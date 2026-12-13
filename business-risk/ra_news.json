@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-12T20:56:01.666815+09:00",
-  "today": "2026-12-12",
-  "total_news": 471,
-  "kr": 199,
-  "en": 272,
+  "generated": "2026-12-13T18:44:46.388933+09:00",
+  "today": "2026-12-13",
+  "total_news": 564,
+  "kr": 299,
+  "en": 265,
   "ranking": [
     {
       "name": "가상자산사업자",
@@ -13,9 +13,16 @@
         "특금법",
         "FinCEN"
       ],
-      "news_count": 96,
+      "news_count": 102,
       "struct": 70,
       "hits": [
+        {
+          "t": "가상자산 수탁업체 KDAC, 장외거래 중개 나선다 - 연합뉴스",
+          "src": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzZl9tbElqdzlUa1FOUTJSWmFHalFfWktMMzZYV2hlRDcwdU5BLVQyMHVoQllEd3FSNE5LLUhha2FiYWZNZ0I5TlN1RjZuTDNETnFielNWaFprVUHSAWBBVV95cUxQVVBFbUg2NVJQckFtSXhQblZ0bFdpclFlSWc2ajB3NkZRU2QtRTM1cmFLQmZscnp1cFZ1R0JXOW5kVFl1bFBZMWR6bUdCTGlIWjVRaUZLX1pTdjhtMjZxWm8?oc=5",
+          "lang": "KR",
+          "pub": "Sun, 13 Dec 2026 03:00:04 GMT"
+        },
         {
           "t": "OKX, DeFi 분야에서 자금세탁방지(AML) 규정 준수의 새로운 기준을 어떻게 정립하고 있는가 - Elliptic",
           "src": "Elliptic",
@@ -38,18 +45,18 @@
           "pub": "Thu, 10 Dec 2026 04:19:25 GMT"
         },
         {
-          "t": "플라이빗, 전 임직원 AML 교육 … 가상자산 자금세탁 대응 역량 강화 - 워크투데이",
-          "src": "워크투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JUklPNGZfTUdMRFYzd3V5UDVZLXA2UjZNMl9ieFRrSktWWHJQQWc1bUl3WTk3cnpoTjczQlJMbHJ1ekxuZHY4enV3V3FCNG1DbkdrNnAyZnBjQnRPakJ3dWdrOXl6LXlFZjlqRA?oc=5",
-          "lang": "KR",
-          "pub": "Fri, 11 Dec 2026 13:33:18 GMT"
-        },
-        {
           "t": "암호화폐: 자금세탁 및 테러 자금 조달 동향 [인포그래픽] - Elliptic",
           "src": "Elliptic",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObnpic1RkZkZhNUNNSUpvcWtUS1RUQVNYb3cwSkpHSkRrMjlHNEJ2RDU5OHh6Y1kwNnRVWXNNVG1MVWg3YkJ1akdxaWpSWWdSNGJRdkw1MFcxLXhHUkR3RlJxVHFJUm9VdEFiS3l1V2p0V2JOSHdEVFAwQXlZVmlwaVRWSUNoNm1yQ0JuV0c4X1ZTQ2RlVk52LTBPMDRseHlQTnliTDI1ZHhMZmZQdFE?oc=5",
           "lang": "KR",
           "pub": "Tue, 08 Dec 2026 11:00:00 GMT"
+        },
+        {
+          "t": "필리핀 중앙은행·세계은행, 빗썸 방문…가상자산 자금세탁방지 운영 사례 공유 - 폴리뉴스 Polinews",
+          "src": "폴리뉴스 Polinews",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EMTF0czBpRExmSllsczFvaWZGallMNFEyYms3SWpXTFhFT1pBZHdzTVVVUGxGM2REczllY3pPQmNrcDJNcjhhZEI1UDJoSTZUeTFIREI3aVRYMGpLNkRmYTZFVzBFdWNHb3dzdnhB?oc=5",
+          "lang": "KR",
+          "pub": "Thu, 10 Dec 2026 06:22:11 GMT"
         },
         {
           "t": "DAXA, 가상자산사업자 자금세탁방지 교육 - 전자신문",
@@ -59,18 +66,25 @@
           "pub": "Fri, 27 Nov 2026 08:00:00 GMT"
         },
         {
-          "t": "코인으로 '검은 돈' 세탁 못 한다…與, '자금세탁 방지 강화법' 발의 - 머니투데이",
-          "src": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EbEsyd0JjTVhMNU9XMzJVS1JUdDZsTTJrZ2RINHhHOFdZMkJvTWR3eGFydGtWaEg3MXVqTy1vbmdDUDF6bThxTnJSSXJ0SXN3OE5EcTRVUi12Wk1obW1wT2xzNl9kaGdlRzNGbdIBckFVX3lxTE12VzNDSnA0YmpnVGEtVDRac2ZudE5ubU0teGU4dHpiRmZCeFh0dk9yQmdLWUlra2l2eGx0Rk5FQlVhT2xIRmFKeDlOUURsQnFIWTBLZi1ZVkZwcUNxdHA0T3g4YXRHUzh3NExoLTlmYnphQQ?oc=5",
+          "t": "스테이블코인 자금세탁방지 은행 공조 제안 [H-EXCLUSIVE] - 헤럴드경제",
+          "src": "헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sbnd3UVMxSkRUUjlUWlVYN1RKWmw0Y1BsbzZXc0ZBRi12SEtUT0toQm54UTZESWdkWnRRNHNTVy1qNC00VUUxTEF1S3BYWWpOZjVLZWp3?oc=5",
           "lang": "KR",
-          "pub": "Mon, 16 Nov 2026 08:00:00 GMT"
+          "pub": "Tue, 08 Dec 2026 02:43:21 GMT"
         },
         {
-          "t": "닥사, 가상자산사업자 28곳 대상 자금세탁방지 교육 - SBS Biz",
-          "src": "SBS Biz",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zYXQtRVZBZ01pOWpabk5KaGxiZkxlbWZBdURjcVBRNE8tTHhZNFNPcDdhQ25CcXAtTU1xX1M3T24tSU81dGU0SkRvMTJRVVlUNEdF0gFYQVVfeXFMTUVsWnM1YUVLdm81anc3Z2ZHWk9pN3pJMktadlhQdmdKSVZHR2tmM1lhZUpqZHhjcVZyNWVkMHdtbGtWLUpQNWVYbGRSQnAyWlhMMURRcGpEeA?oc=5",
+          "t": "필리핀중앙은행·세계은행, 빗썸 방문해 가상자산 규제 대응 노하우 공유 - 뉴시스",
+          "src": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mM1lWM0tyRFQ1VmNoMF96MmtldW50bGc3RXJibGJfR3YzUWxvZUNZdGl6TFR6VnRDWURlLTNsNTFpeVZOQmF4N09DcnhpVFFCeTU2T0R6MUx1SFh3Z05XadIBeEFVX3lxTE1LdXZfU1lJbHNhVU1KM2pPRmhNZTg5cTBpU3hON04zTkRLWnNCQjhndGhfYW9aUnBZeFQ1WHpfVGhyU3hvYnBiaDdfVWJZVTVtaUJiVmM3eFpyZVZjZ004NG9jbFVLb0kySjFCZGFQb19oVzZnVm91eQ?oc=5",
           "lang": "KR",
-          "pub": "Fri, 27 Nov 2026 06:26:00 GMT"
+          "pub": "Thu, 10 Dec 2026 00:33:42 GMT"
+        },
+        {
+          "t": "8천억 대 도박 사이트 운영...테더코인으로 자금세탁 - YTN",
+          "src": "YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zUTNjaHdBUmFEQjF4S3R4TW1wNTB0UGZyc1pmYkZxLXJUV1NRMlFWSDVlZ0kwMzRfVWVNMVdrRDNESTBPaTloTzVMek0tSnJtWGpTZEppU0dwUEFNUnc?oc=5",
+          "lang": "KR",
+          "pub": "Mon, 16 Nov 2026 08:00:00 GMT"
         },
         {
           "t": "퇴출 코인이 범죄자금 세탁 수단으로…장외거래 '사각지대' - 연합뉴스",
@@ -80,25 +94,11 @@
           "pub": "Sat, 07 Nov 2026 08:00:00 GMT"
         },
         {
-          "t": "\"명의도용 됐다, 코인 구매해라\" 신종 보이스피싱 기승 - 연합뉴스",
-          "src": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12T3ZpT2k4Qk8tVS1ib1VFR1BjTDFQLURmbHZLNWhjLTFacExUWkNTbHVTaHBvUGxxNnVOeVdvelBlb3VsaWFoY0dPdmdlUlMtRVZTc2V5X3djaFnSAWBBVV95cUxOQkhkRGt4QzZBZkpCaFRSbjFUR0s1VFNDdUdybmE2Y3VzeWxYU3o3b21DVkZweG9ha2UwZ1V1MVRGa2dDWnFMckR3Wnd0aXJXQnVTX0ZhdGZUZGFFMlY0cVE?oc=5",
+          "t": "미 재무부 \"'이란 자금세탁' 가상화폐 거래소들 제재\" - MBC 뉴스",
+          "src": "MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3YWYzak5FelJ1am9tZWlUZEJWSFAxcWprYUQ4eDhUbGhybDJVdTg0WGt6Q3RBNXRaMFFBbWdGT1JHbk1EeDhUZS1zVjl5eS10S2ZkRWxkMWFaYVlpQVlJVGVGazVyUjRrejN3Q09MN0VWUUgw0gF0QVVfeXFMTzVFX3lYeVVKY3hSX2VBUS1POVdtR0RQZHNYMThCYlZnenVwTm5BU0tFQ1FKMVo4S29pZF95QlR3SW5XMm9WY3JNQzFEc1B6Q3Z1bGpNbDQwOUhoY3pXVkVBbkNPaEk4V3lWTXg1cno4Rmk0V2U?oc=5",
           "lang": "KR",
-          "pub": "Mon, 07 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "t": "경찰, 코인거래소에 묶인 '피싱 피해금' 263억원 주인 돌려줘 - 연합뉴스",
-          "src": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HUk52dFpXdjZZSG1ocl9fSERXUVlQV2hFVDhLV2FrQmVmZ1RlenlIVy1xNXlyZTV1dnoyQ1NQWm5Ya0luc3ZxUGZGMndRRWVHVUVLMWM2YzBQMDDSAWBBVV95cUxQSVQ1cGVFVE5KcDNzQXJjbGhTM08tS1p6R2tIMDBaLVBoSDB4UU5SMlRBbnY0bzU0VWI0TzJBNEs4Z1RfOFZ3VUszYWNFa2pjSWc5cUFKOEtWNW9tMm1ZLTA?oc=5",
-          "lang": "KR",
-          "pub": "Tue, 29 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "t": "The six types of crypto mixers - Elliptic",
-          "src": "Elliptic",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Pc0VraEE1dEpHNXlDYk1pOU9rbXVIMDg1eGItSEFWVTN1YTkya2lIOF9PZFdBbW1pc1pOa28zem5yM1ZaLVl2V1I0N253MmFxNEg1Ty1UNWFqQ3BYc2JkeV9ENzZQd1U?oc=5",
-          "lang": "EN",
-          "pub": "Fri, 11 Dec 2026 13:19:00 GMT"
+          "pub": "Sat, 08 Aug 2026 07:00:00 GMT"
         }
       ],
       "news_score": 30,
@@ -112,7 +112,7 @@
         "특금법",
         "FinCEN"
       ],
-      "news_count": 24,
+      "news_count": 26,
       "struct": 70,
       "hits": [
         {
@@ -130,6 +130,20 @@
           "pub": "Sat, 10 Oct 2026 07:00:00 GMT"
         },
         {
+          "t": "8천억 대 도박 사이트 운영...테더코인으로 자금세탁 - YTN",
+          "src": "YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zUTNjaHdBUmFEQjF4S3R4TW1wNTB0UGZyc1pmYkZxLXJUV1NRMlFWSDVlZ0kwMzRfVWVNMVdrRDNESTBPaTloTzVMek0tSnJtWGpTZEppU0dwUEFNUnc?oc=5",
+          "lang": "KR",
+          "pub": "Mon, 16 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "t": "마약·도박 등 범죄 자금 추적 강화… 변호사·회계사도 자금세탁방지 의무 - Chosunbiz",
+          "src": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUUhGN2c3RmFubWQwbklMZVNsZkdEZjhwMjVudVJucFpaUHFaVEV6LVFfVHpHMnRoNTZZWHhtc3VzQmp3YUFpUWNiaDFYM0NMaDFaRW9EcUZQUnp2ZWlYZGQ5eXNCcFM5eFBHM0lPenFIalJMWGhJZy1wSGhHRmRwTNIBlAFBVV95cUxQdDJ3VUJtU0htMnVMeUFRd2s4amZObHBJbC14bjJpYm9WNnFMUXl6UlhpdDBlaVFkSEZlS0NHZ1g4Ung0cVFCeDdRYUUybjlhTXYxQzEzbzFTeTc1dk9ELWtpSFplSmJ5TXl2cDQwMkZ4ZXo1QjVXYTY2ZGVlRHVKWm9DanZzRXlCSTY2ZEZXWFBzVmR1?oc=5",
+          "lang": "KR",
+          "pub": "Wed, 16 Sep 2026 07:00:00 GMT"
+        },
+        {
           "t": "태국 거점 불법 도박사이트 운영조직 적발…9명 검거·4명 구속 - 프레시안",
           "src": "프레시안",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pa1R2Qmg3V1lZM21wanIySXNyQ3FNZ1FLemVHLUpEb21Id3pmSmxVV295QjE5VnNZbU1qMENqVEszdnFkUTB2Yzl4ek90R3llYkFuN0k3TDVUeVltTDVldXo1MVNIQjNWMGY4?oc=5",
@@ -137,53 +151,39 @@
           "pub": "Tue, 08 Dec 2026 04:27:34 GMT"
         },
         {
-          "t": "경기남부경찰, 태국 공조로 500억 원대 도박 수사 - 경인종합일보",
-          "src": "경인종합일보",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YS0MyUzFGc3VLLTgyS21ndWFacWhDb0FvOXBUckpFR3ZWMVhnV1FSaTBkdV9TMWtlZTlHN094NWZYZXZPRTA1dmhBdjB3bzhOZjRONjRuajdsZko3SlYyTnpKWjRKNUFScWZhblBB0gFyQVVfeXFMTmRld0NqVHY3NmxJek1oZDNLN0x2eE1SOEh2a0hmSm5Sbko3RDR5UlJEbzYtVk9UWjFsSi1sb0FqTTQ4NXFrZlIxYWh6R2Jkb190TnRkb1VGQVJuYkJqTFh3b200RkN5Y2NaTllKRGJFX1pn?oc=5",
+          "t": "광주공소청, 불법도박 범죄수익 271억 세탁 일당 구속 기소 - 연합뉴스",
+          "src": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ScHVrWkM4YV9IXzNlMjl4M2ZnY3NWTlQzWndOVkRVcFJEZ0xNcHRlSXhFQVZNLWg1ZWZGdEIzZlE4WkkyaVFweEx3X1RLcEZRMGJmVEVBQ1VwckHSAWBBVV95cUxOdmJiZlZpVGs2YkJ6Ql9RSjdGSEN2RU9vNzBmNVN2UEx0NlRsVHRvUm92MXd2R2JMdjBRTTRYOElURVc3QmxoTFVBVnZZSW95UjV1MUlXZEh6VHFZbmRScEk?oc=5",
           "lang": "KR",
-          "pub": "Tue, 08 Dec 2026 05:05:01 GMT"
+          "pub": "Tue, 03 Nov 2026 08:00:00 GMT"
         },
         {
-          "t": "사기부터 도박자금 세탁까지…‘MZ 조폭’ 무더기 검거 [지금뉴스] - KBS 뉴스",
-          "src": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02YkJTeGFuYWRybEN3Y1FVN1hka1Q4SVVFRjktc0dzNXJSRjhHZG1xNkprcGY3OTM5aVd5NHZSOGh1Q0stdGJWUVpHTlJxRVl6NzR3RDRuM1RDcGM?oc=5",
-          "lang": "KR",
-          "pub": "Sun, 09 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "t": "제주도, 외국인카지노 3곳 자금세탁방지 전문검사 실시 - 헤드라인제주",
-          "src": "헤드라인제주",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aX1YtMkRRRlF6U1ZUV0lGbVBnSWZ5ZUlMNnloa01oTVM0dmJkQUR5eUdreGs4ZlA4dFowbkQwRVRBaXdXZ3g0dnF6VDhlTGtMN3FfbXJpRkw4UERKV043ODFNQ3p4YnZOMzF5TkgxQWpndXM?oc=5",
-          "lang": "KR",
-          "pub": "Wed, 05 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "t": "불법 도박사이트 자금 270억 세탁한 일당 8명 검찰 송치 - KBC광주방송",
-          "src": "KBC광주방송",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EVk5tUjZld1dENXV5elQ4OXBJMmJpQW9XbmZIYVBnWkU1N2Y5RmJuUzdSX05xalV6NWxqb08zVHRQVU5IOVdFRnBkYkh4OVJTeDRMNlNicUp5a0wxZGdGYg?oc=5",
+          "t": "불법도박 범죄수익 270억 세탁해 준 일당 구속 - 연합뉴스",
+          "src": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BTGp3M2RXNWJjZDFZTC1RcG9aRmNvNjlfLWlnMW94Sk5sQV9VWWExUmJIOFlMcm02YjI3VWRmVVQxWnk1T255QW5DVV91X3F2cEtHYVVWdHZkOHPSAWBBVV95cUxNMm5hUF8tcFZoMW9OdnphSTdMeDZPSlRsTXZvbi0xVXktblBFbmpVdmVFTWNLWHVwNGNRa0ZFeU9WUUdNZi1yWnhPRnZ6QmRrZUYxZWVpdUVzT3lSRjNTTDE?oc=5",
           "lang": "KR",
           "pub": "Mon, 12 Oct 2026 07:00:00 GMT"
         },
         {
-          "t": "태국 거점 500억대 불법 도박사이트 적발…국내외 연계 조직 9명 검거 - KPI뉴스",
-          "src": "KPI뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82RW5BeHpLaENaWEZNYThsTFV1SXgzWGFWb1RDY0lGdDJxbWRVLUZYRndZc0stNnZ0Q0xYTXJqdGNuaHlvcjV5c1hPUWNDNDJwM0hRVVViZ9IBU0FVX3lxTE9zZXdEMEo3WWppTUwzVTdqeW5CUlVZeDBFdUJ0TmN1cFBESTlDYlVRMmYzSTNoSEJLQ0cyelNBYnB2OFV5SEhNVVlOYjFjSXFGWVBn?oc=5",
-          "lang": "KR",
-          "pub": "Tue, 08 Dec 2026 02:22:19 GMT"
-        },
-        {
-          "t": "\"계좌 동결\" 도박사이트 협박…은행원 연루 범죄조직 검거 - 연합뉴스TV",
-          "src": "연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55TjdLZ2pDTE1rRFRRWjJpWkhkLXdjNFZjMUNzZ0tLdFBQQkwtd0QtNTFydWd3VHlqb1VOeVBnMmRWeVNabDJEckotVWJaSUZDc2VhUW5qQm1LR1BiV0RoTGlvZ1k0T2M?oc=5",
-          "lang": "KR",
-          "pub": "Tue, 13 Oct 2026 07:00:00 GMT"
-        },
-        {
-          "t": "도박 운영자 협박해 23억 갈취한 대포통장 조직…은행원도 가담 - 연합뉴스",
+          "t": "아들 운영 불법 도박 수익 숨긴 아버지…검찰, 재산 70억원 몰수 - 연합뉴스",
           "src": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mN0dOX0dtd0FOdHlOMi1zOGQ4Zk83NS1PWWZVZDBlbENVTlhrZUFzR2ItVGtneVJLeDVlSzB3WFdsZExiMHhKYlVtam0zbE43bUlyNG8zcEVkSHPSAWBBVV95cUxOc1FSWUNzdm40T21GWWNSaDFaTzkzMjF4NnhUbzAzTV9qUmxURGRyT21SaXp0M1RQbTZ2dE8wTVpIRXdwUEhjdzVwd3I5M0dBOThGcDVkbzBYOEtuWXNka2c?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93UWszZnJvanJ0YjEzbThaUHNKTWhseF9OZXJkbS0wZXFxUGxkS0RDM2lUdExoV2wzdWlCNjcySC1vbUxZM0IzbGx0X2FIdWJLSVY1czNIdGdzMWvSAWBBVV95cUxNUExES1B5WHpnV3lRSlVZYThUQW1PVWxqM3h2Z004bEt3YlViU3FrQ0pIT2MxSlcwVmpTTDBpMVF0M2dXcFN0TFZ4c1Q5aFE5eEhnUWZXQTkxRUNhS1V3SUg?oc=5",
           "lang": "KR",
-          "pub": "Tue, 13 Oct 2026 07:00:00 GMT"
+          "pub": "Wed, 05 Aug 2026 07:00:00 GMT"
+        },
+        {
+          "t": "[속보]아들은 불법도박, 아버지는 자금세탁…검찰, `부자 도박범들` 수익 70억 몰수 - 국제신문",
+          "src": "국제신문",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRE5TbzJPX3Y1NXNKVGxjYjVCZ0RoNDE1WGxNWEsyUVJSeERKaWhvTFJMMng1VzkxWXZ6UGJGVXhBOWtLd3NSbENUR3VXWEFiY3pwaFlET3JoMHo2cnpsMi1vaWtsUlpsYXF3b2N6bmtWdkhtS3ROUVhCb2YtV3RIdVkwbEJKblpmcjNGSk13?oc=5",
+          "lang": "KR",
+          "pub": "Wed, 05 Aug 2026 07:00:00 GMT"
+        },
+        {
+          "t": "도박사이트 범죄수익 70억 전액 환수 - 국제신문",
+          "src": "국제신문",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY2lCSEtsWlFWdjU1aEM3VlJGc2tjYThTcjhObHhxdWFrYXJBVTdvSzBBdzZPSGNZS2cxVmRIZFhBTXl6d3lweXZMYTBmZmRnRFZuWUZ5QV9kYkVCRDlEUFlEVDN3REU0RDFqYnJoUUhSM2k5MTBFcW1FQ09XWmVRYkNPekFJdU9rTlYzai1R?oc=5",
+          "lang": "KR",
+          "pub": "Wed, 05 Aug 2026 07:00:00 GMT"
         },
         {
           "t": "보이스피싱 돈 세탁 조직, 도박사이트 협박해 23억 뜯었다 - 조선일보",
@@ -193,11 +193,11 @@
           "pub": "Tue, 13 Oct 2026 07:00:00 GMT"
         },
         {
-          "t": "Owner of McAllen Gold & Silver admits to laundering money for gambling ring - ValleyCentral.com",
-          "src": "ValleyCentral.com",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd1hKNDBpUnpHOU1oa254YkI0bHpiQW9VMmVhU1hJU0pvLXpwQlE4VFUybFdORGNMWDU2ZHBkNllUb2dCbHZFc09JQ040elpkUGtwMlE4b25uejFvanRuWWxia2lrb3EzUUtrWWwtdS1odkpSWmpUb3o3YVkwUEp6QTFDaFpERnZvNWlrY0ZKSktaTEFIalFyek5DYTduWWdfeTdCekp2VWYwUTRUTTN6Y1JVam43NFZMZ1llbNIBwgFBVV95cUxQLWhKTFd5YVFDeVJQaWNVVVdWOXJMQ3B2cHRhY2tucWlCeFZob3NJZVJnMFVkc2JuZUNkR1hyekI1U2ZNd0lHaUlGZUZoYWlWQkx4LURnYTFJS0JrYVZHNWo4VVUtZnNRNzVVVEtqZC1mQ3h4SWMxeW9kZW1pS2pzSE9oS25Lc1dMU3VsZnR2Qjg4Wm1KWXNQb1IzTjNJSXVnMWFkN25yZ3RiWGFRcGdpcThHSl8tLUhLcmNrY3pjeDUtZw?oc=5",
-          "lang": "EN",
-          "pub": "Wed, 09 Dec 2026 21:37:05 GMT"
+          "t": "\"계좌 동결\" 도박사이트 협박…은행원 연루 범죄조직 검거 - 연합뉴스TV",
+          "src": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55TjdLZ2pDTE1rRFRRWjJpWkhkLXdjNFZjMUNzZ0tLdFBQQkwtd0QtNTFydWd3VHlqb1VOeVBnMmRWeVNabDJEckotVWJaSUZDc2VhUW5qQm1LR1BiV0RoTGlvZ1k0T2M?oc=5",
+          "lang": "KR",
+          "pub": "Tue, 13 Oct 2026 07:00:00 GMT"
         }
       ],
       "news_score": 8,
@@ -211,19 +211,33 @@
         "특금법",
         "FinCEN"
       ],
-      "news_count": 1,
+      "news_count": 3,
       "struct": 70,
       "hits": [
+        {
+          "t": "보이스피싱 범죄수익 1억 원 금·가상자산 세탁해 해외 송금한 일당 송치 - BBS",
+          "src": "BBS",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rVzJVbEZlSGV1aXpzOF96a0JraVBUdEFYYS0wSzkxclk2ZFBWUVgwVnBodDJVMjVKX19CNFlGcDJpcl9ydXVoTS0tWGxuTnJYN1ZMNVNRSzdmd0hyNnVNbXRFWFZOQVpuU21v?oc=5",
+          "lang": "KR",
+          "pub": "Thu, 29 Oct 2026 07:00:00 GMT"
+        },
         {
           "t": "[2026국감] 간편송금 거친 보이스피싱 피해금, 계좌 지급정지 3.5배로 - 스트레이트뉴스",
           "src": "스트레이트뉴스",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5NjUtQ0NsZzdiOElJTW1jZGJJeC1kLWdURVplUWxya3pqNmoxZXR4X1BaOWdXVEJGNWpMX216TkFkNlI0c3ZzV1hucmd2TXNmZGxMNTN2RDljdTViWkVTMkIxeDlLbFhRMEFaUmF6VkNuT0XSAXdBVV95cUxPS2JPaGI1NGZieUM0Wnp5SlBZYVUzQ0VfTmU4b1B4NEVwSVZxU2QxaXNfLV9uNlB2cXl5d2VuTUE0ZGxKX3VCdVd4dzFaaTNqNlhmSHZ5ZE0wMWx1YWc0UU5jMmtBR1dvSW91bVFLTWlJUzZKbkgycw?oc=5",
           "lang": "KR",
           "pub": "Tue, 13 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "t": "Banks See Red Flags in U.S. Requests on Venezuela Money Transfers - The New York Times",
+          "src": "The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYkEtRzhuRVhSRWg3cVhQXzNNVFZtVXptd05OZDJZSU1Vck1xeGVZa04yWmxGN1pYZVB6cDRuRmgyR3B1REtWbWRmUk03cWVyN3R0akYwNGlXa3ZiQ1drdlFNNkN1SGdzbmdiN2NnUTcyMUs3dlVZNGFWb2N6b29XMVEwa2tnM3BzdFE?oc=5",
+          "lang": "EN",
+          "pub": "Tue, 01 Dec 2026 08:00:00 GMT"
         }
       ],
-      "news_score": 0,
-      "total": 70
+      "news_score": 1,
+      "total": 71
     },
     {
       "name": "부동산",
@@ -232,9 +246,16 @@
         "FATF",
         "특금법"
       ],
-      "news_count": 2,
+      "news_count": 3,
       "struct": 65,
       "hits": [
+        {
+          "t": "˝독립몰수 대상서 성매매 범죄 누락˝…범죄수익은닉규제법 개정 및 건물주 부동산 몰수 촉구:동아경제신문 & daenews.co.kr - 동아경제",
+          "src": "동아경제",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE42dkZWaER3S1YyMWR1bXRRZnRybzR4Rk1qTkp3MFg1ZDdiWTYzdkZPMmZBYWVJeEVXcWhrNUFLbk11cXUyclHSAWJBVV95cUxPVEVNbjVxUHE0cE0tWHo0SkpGem5EeGxGT2lKNU0xOWpRX29yV0lNRm9kR214ZnlaWlM4X2NaX2xZWGlKTTJqWVdnR0dfVkRrcEVhYTF5S2piWGVGQVZMVHFXZw?oc=5",
+          "lang": "KR",
+          "pub": "Wed, 07 Oct 2026 07:00:00 GMT"
+        },
         {
           "t": "3 Bay Area Men Helped Launder Millions Through Cash App, Real Estate: Feds - Patch",
           "src": "Patch",
@@ -254,41 +275,13 @@
       "total": 66
     },
     {
-      "name": "법인설립·신탁(TCSP)",
-      "level": 3,
-      "flags": [
-        "FATF",
-        "특금법"
-      ],
-      "news_count": 2,
-      "struct": 65,
-      "hits": [
-        {
-          "t": "NBI, US EYE JOINT DRIVE VS. MONEY LAUNDERING NBI Director Melvin Matibag is seeking closer cooperation with the US Homeland Security Investigations (HSI) to strengthen efforts against money laundering and financial crimes. The proposed mechanism aims to help authorities trace offshore assets, identify hidden ownership of illicit wealth, and recover proceeds from corruption and transnational crimes. 📹 NBI l #AllYouNeedToKnow - Facebook",
-          "src": "Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSnpOeloyRXNpNUFCN0h5clJZUk9pdlFyRFgyLVdXTl9CUnZTT3piNmlCMXEwOG9YZTRRM29XTFgwNFhGNkRMazJrcE1VdFRsMkZHMFVyU2V2ZF9ma3NkYTJCSk5aUzZ0ZzRZQnBJRFRQZFRlbkpHMEw0NlYzb3NEZXcyNjEtSmw3Rm5nN004UnV4SlJvbE5vUk4xUk0zbktBaHpxbVAxRmZySmtuelRJV2R2a0Qwcm1QYzFZVG5odlRoRWoyd2lvRFNOeUhraVZlV2Q1UlFWb3EzaG9HVDdr?oc=5",
-          "lang": "EN",
-          "pub": "Fri, 11 Dec 2026 00:32:42 GMT"
-        },
-        {
-          "t": "Trust companies turn away crypto-rich on money-laundering fears - Winston Taylor",
-          "src": "Winston Taylor",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLUZVUVdkcm1URFpfSmRyRGoyNUk0U1FKbnJFaUxyZUZPLTNqbVFHRTBYZ2VvRFFENEtLMmhMNE1URy1Hel9MR1kzcGNRcVdLU3ljNnJyaXFub2cyNUN2WVdHOFhSOWlaV3daQ3ZLSF8tN2lPMWEzM3dqSm51S05RRFUyVFo2b1NOM013T21qc3EtT254cDAyUG9YRVE4QTNYWE1TNg?oc=5",
-          "lang": "EN",
-          "pub": "Fri, 11 Sep 2026 17:32:18 GMT"
-        }
-      ],
-      "news_score": 1,
-      "total": 66
-    },
-    {
       "name": "귀금속·보석",
       "level": 3,
       "flags": [
         "FATF",
         "FinCEN"
       ],
-      "news_count": 1,
+      "news_count": 2,
       "struct": 65,
       "hits": [
         {
@@ -297,6 +290,34 @@
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd1hKNDBpUnpHOU1oa254YkI0bHpiQW9VMmVhU1hJU0pvLXpwQlE4VFUybFdORGNMWDU2ZHBkNllUb2dCbHZFc09JQ040elpkUGtwMlE4b25uejFvanRuWWxia2lrb3EzUUtrWWwtdS1odkpSWmpUb3o3YVkwUEp6QTFDaFpERnZvNWlrY0ZKSktaTEFIalFyek5DYTduWWdfeTdCekp2VWYwUTRUTTN6Y1JVam43NFZMZ1llbNIBwgFBVV95cUxQLWhKTFd5YVFDeVJQaWNVVVdWOXJMQ3B2cHRhY2tucWlCeFZob3NJZVJnMFVkc2JuZUNkR1hyekI1U2ZNd0lHaUlGZUZoYWlWQkx4LURnYTFJS0JrYVZHNWo4VVUtZnNRNzVVVEtqZC1mQ3h4SWMxeW9kZW1pS2pzSE9oS25Lc1dMU3VsZnR2Qjg4Wm1KWXNQb1IzTjNJSXVnMWFkN25yZ3RiWGFRcGdpcThHSl8tLUhLcmNrY3pjeDUtZw?oc=5",
           "lang": "EN",
           "pub": "Wed, 09 Dec 2026 21:37:05 GMT"
+        },
+        {
+          "t": "Larry Fink now calls Bitcoin ‘digital gold’ after once calling it ‘an index of money laundering’ - Yahoo Finance",
+          "src": "Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU2JzRmtMSDFwa0FNWGYyd0lxVzNUZEtCQms3Xy1TWHJPNXVEdFJvRjhsbzhZZ3VEZ29TemxrRjI5eHlaOFEwZU1EMzVIelpWTkNVdzVIcUZnM0VaRGhrU0NrUENMZnVNQmd6N2JjVUptX25ZcC1neGlrSjJRUmpqajlsM1FkbTIxZm1hOWIwVTRQaXNTS0t3Rw?oc=5",
+          "lang": "EN",
+          "pub": "Fri, 04 Sep 2026 07:00:00 GMT"
+        }
+      ],
+      "news_score": 1,
+      "total": 66
+    },
+    {
+      "name": "법인설립·신탁(TCSP)",
+      "level": 3,
+      "flags": [
+        "FATF",
+        "특금법"
+      ],
+      "news_count": 1,
+      "struct": 65,
+      "hits": [
+        {
+          "t": "Trust companies turn away crypto-rich on money-laundering fears - Winston Taylor",
+          "src": "Winston Taylor",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLUZVUVdkcm1URFpfSmRyRGoyNUk0U1FKbnJFaUxyZUZPLTNqbVFHRTBYZ2VvRFFENEtLMmhMNE1URy1Hel9MR1kzcGNRcVdLU3ljNnJyaXFub2cyNUN2WVdHOFhSOWlaV3daQ3ZLSF8tN2lPMWEzM3dqSm51S05RRFUyVFo2b1NOM013T21qc3EtT254cDAyUG9YRVE4QTNYWE1TNg?oc=5",
+          "lang": "EN",
+          "pub": "Fri, 11 Sep 2026 17:32:18 GMT"
         }
       ],
       "news_score": 0,
@@ -313,6 +334,13 @@
       "struct": 45,
       "hits": [
         {
+          "t": "Hartford man accused of fentanyl trafficking, money laundering after feds seize nearly $400K - fox61.com",
+          "src": "fox61.com",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOWFVNNUh0bEw0WlJMU1BJWEFDMFZxeF9qTjhmcW45aTFrUUt0REZNUWNBelpSTnFnck52YnYxUlpJcWtfcXNOb285N2RRaWNJUWY0WXhNZ0dJNVc4bkdPLWhZR1hGb3NTNE04WFpGakZ6WnJlcXdvRTdkR1hwbFd4cl9vaWdIby01ckdzMTNYLWMwbHlGRHFCb3UtTEpmOGtiYnF3TmtVcGtTQzZwcVZWVG9taDBKYS1OMmlyT2REY2hxX280YUxMR21CSURyUDNjTWRoMmJpTmZ1WktkU3VZMzBpeVFuRGstdElFNWUwMlNoSW8yd1NPTXpHREJBWFhKLXFtOTdhbW9nNEgy?oc=5",
+          "lang": "EN",
+          "pub": "Sat, 12 Dec 2026 22:58:00 GMT"
+        },
+        {
           "t": "Hartford man indicted on narcotics, money laundering charges - WTNH.com",
           "src": "WTNH.com",
           "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU1l2UFFRdnlEZU1HTWRkck9vWlN6SzVLSTB6cDFIVEw1NnhidGVMdmd4dElpNGtYT2dQdVhYclBncnVzOC1ndWtrRUY2LS1NQWZxX3hNaVhSY3Ziam9mbE4yVEI1WmRTcC1PeVJheTN2SUhwTkhoY09rN0VxNEFfbGY0eS1XenJSS0RJOGR5UmM3Wm1wUEVpYjhlSWNOX3ladm1ac2RTeUJBaU3SAbABQVVfeXFMTzFGakVHM3NoOXdYOV9jWWFyV2lldngzMEktRGgtN2VvbEtURTg2VlNTNGdJTV9vNmhiT01sRmhONW5pcElLaFRZYUstalJnX0hxeTBMaEtmWmkyTkM4LXZCa3lhSm0yX3pURGxfZERvOFp2T2VFcFAxNWpvejBubWNORzY0ZzdFRzhyY29pSnRNazVRaHU3SmpxQjByM25OVC0tTnZZNFVPREpva1RINm4?oc=5",
@@ -320,18 +348,11 @@
           "pub": "Fri, 11 Dec 2026 21:59:10 GMT"
         },
         {
-          "t": "Italian Mafia in the Caribbean and Central America: Criminal Networks, Cocaine Routes, and Money Laundering — Part II - Diálogo Americas",
-          "src": "Diálogo Americas",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOamo4MS12YlJUM2FMUC1aTEUyWFhwM1QxWE5tMXlCQ3BTcTRjSDVENmZOR1JDWjhrMUZseFZKS1BPUnFYb1UyTWppQ3VkV1dTUnJDaVhUNjBLSHB6WFFRekJFMENRRHNVcUdENnpvMGxjVjh6Qkx3dTM0THNJWTRVZm03YUtzVF9hTjlzNXRPUUJ2RHUwc2lBdEhQWWxESEdjOFltNnB1cmNDYVctYS1kOTkzRkNtNFVzbXc4RG9QS2RkOVJYdC1xTnU4UHBhZFREdm1mclZPZUt1WDVHdUhHZWdxbER6UQ?oc=5",
+          "t": "The Department of Justice (DOJ) has placed 15 people under an immigration lookout bulletin order or ILBO amid an ongoing investigation into money laundering activities involving high-value Pokémon trading cards. http://tiny.cc/jm1f101 - Facebook",
+          "src": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeTFPNXk4dE9yci1ZRlZ1eU5QRHdVQjR0X21XUHZLazk3T3dRby1Rai10ZjFzQ0FpM2c4UjdndzZlMGpXT2haTWlzYllReTU0TklsaGlLaVVvcW5qUHNpYWE2aVdRcWU0OTB5M2g3VEw5aHgyVDdUaTJyWVlMYmhiNUc4ZGJweUNZVTNzaXdDdGJCQUVuekV4VzR2N1h6dnA3b2N4YkxacDgyNVprbkZYQmhKTDBBbDQxNkU4WWo0N1YwRkdoUFJmaU1HYlZwTDFKQnJKLTZZbVFhV0U?oc=5",
           "lang": "EN",
-          "pub": "Fri, 11 Dec 2026 11:00:32 GMT"
-        },
-        {
-          "t": "From $312 Billion Marijuana Chinese to Cartel Money Laundering Warning: America's Cannabis Experiment Unravels - Eagle-Tribune",
-          "src": "Eagle-Tribune",
-          "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQRGh0ZXdYX1dYa2d1NGxyMHFsREM5OFhEM0hGYk9vVE5FbFdjNFl5eDk5c3JkZzl5R2dNcmNEaHM0OGRLcmViMHJuR0JBTW9VX2VoMnk2Y1FPcGpMalJsa05NSFZIYlNSNWI1MndvdEdYWnNxZ3RYSmVwLVZkd0g4aFdldTFmUXhSY0lLODNIUmpjWWNodkkxUUYybFJQdnhoSzVKaVZHZk1KbDRlNlc0OGFoZERFd05leTFKSjRKU2lzRktZWjNEZF9Ucy1hTFA2cWVoVE1TNl8yZXN2dk1NZVNvaUVkYzg4Z3lFNmtIWGo2NTFmRHRiSHMyNmVpbS1pXzlIbUVfNDdSRU9sdUNwdEpmMm1CakI4Nzg1S0FB?oc=5",
-          "lang": "EN",
-          "pub": "Thu, 10 Dec 2026 12:16:52 GMT"
+          "pub": "Sun, 13 Dec 2026 01:45:55 GMT"
         },
         {
           "t": "Homeland Security Task Force Arrests Alvaro Pulido Vargas to Face Charges in Multibillion-Dollar Venezuelan Money Laundering and Bribery Schemes - Department of Justice (.gov)",
@@ -339,13 +360,6 @@
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRDNZdWo4ZUxaU3pyUzlYRUZlcW9IZVMyc2J2TjFZSk02cnVZMkwxUkFabVI3SDFQUU1ubjRmNlJ0MklTanByNlRKWEdXajJLZDBzT3JGMHI0V3ppc0ZZUFJ4OVlheHdSNUdTZ0dnUWM4RER4TjFkSk1rUFpHTldyYkxIUGxYOTBzNmdzcUxTbUlWZzY4R0JQbzI0VjE5QmpBdEpYUUF3RXNNaW5XdzBkMjktb19OSDJOdlowQnJB?oc=5",
           "lang": "EN",
           "pub": "Sun, 11 Oct 2026 07:00:00 GMT"
-        },
-        {
-          "t": "US Claims South Korea \"Laundering\" Chinese Parts… Why Target South Korea? - SBS 뉴스",
-          "src": "SBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OSXRKQ0tQdWlKejU3NXRZR1IxaVcweFNjdVdmOXpNTHlVbXRtQURTUmQ1bDYtc2haSUQyb2ZmdVhJQXJ1a2JjRFAxNllmS2huNTk0Y3FuTU9uZWMtMzIxS2Z5UEc5YnBYLW5IQW9n0gFmQVVfeXFMUGRmelJyVVYyWEdUblptUG1rcmNEeER0eFZXYVN1aXNwc1lZTVl3anlxWV8tRmJZYWZQWFk1VUFuYjQ3YjVKdzBUa29rMkJtQnZ4UkRRdXBzQjFTUVFNV1BNdkdTMTlR?oc=5",
-          "lang": "EN",
-          "pub": "Sat, 12 Dec 2026 11:16:20 GMT"
         },
         {
           "t": "Trinidad police raid ex-PM's homes in party headquarters corruption probe - Yahoo",
@@ -362,6 +376,13 @@
           "pub": "Wed, 27 May 2026 07:00:00 GMT"
         },
         {
+          "t": "Minnesota money launderer charged with funneling $750K to Mexican cartel - FOX 9 Minneapolis-St. Paul",
+          "src": "FOX 9 Minneapolis-St. Paul",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlRFU1F2elhORHNEMkJrOG9iYklGNzBaSTZFRXRTN1NHcTlvcTI2Yjllel9uNDI0OXpxOW1ibGFndnl6VnZtRl9qb3JlTGVPR0k5OGlrdXVJek9kXzNzV1dVX2RXQVZpWkR5ZkhsLXY3RHU2alplNmlCd09MN3hfcmo2a2VUYmVUVkpBYWsyZFpBcG96WDQzWTJSV0EwLWhfQ2tR0gGoAUFVX3lxTFBQM0VwZnFvLTU0SDlXTEpYMEVieXJ4LUZaMWluZDZPVlR1dlNSOVExd2pXSVc5am5mSlV0bVVsZXFxWGk5RFRzRnBNRFBEZWlhNDZGUHpLSHlKZjVBLUlqbTM5Q2dmZEUwTU85M3gyWElxdTJDTVdGR0lZUzQtNGZXU3VaZVpzNFhtX2JnM2hPcWc5Uk9HU25hcGEtd2ZwSGtnY2lMZ1dDaQ?oc=5",
+          "lang": "EN",
+          "pub": "Tue, 25 Aug 2026 07:00:00 GMT"
+        },
+        {
           "t": "Chief Financial Officer Blaise Ingoglia Announces Arrests of Life Insurance Agent and Her Husband After a Nearly $382,000 Insurance Fraud Scheme - The Florida Department of Financial Services",
           "src": "The Florida Department of Financial Services",
           "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOSVpIQ0RDMW9kNHZiX195ejZzeEo1MklkTzhNUlpjTFhPUWxqZ2ZfZUs5MktWcUVwQ3RzRkJnV0dqbk5TUk0wNlNucjgwN3VCRmR5YUQ5bGZoUllqdkNXN25XVHlXa18yclJ2RGFBMjdTdmY3LVNrQ0h5VENOVlF1Qm9VRU5NcHhoOFh4b1lYWlNvTi1JTTlma1J0ZWVyMnk5UXlSUXdHUFNCT2tSaTRTWTVyeVJLSlN4UDVWOVBXaFRJU1ZuWmhiZGdMTGsxMjZoM3Q2Q19ROFcwV1VFNnFra3lnSHRmbEZZaEdoUmo2RTFUU3YtM1VDOVVQTG9CSTkzT2RlSjhsTmZxSXpVYUpDWVBubjVyNFg4dnZXQncxX0lNUDdMQlZySm00aFktek9wbHdfNXNCNUF0TGN2amI3c3RMVQ?oc=5",
@@ -369,18 +390,18 @@
           "pub": "Thu, 20 Aug 2026 07:00:00 GMT"
         },
         {
-          "t": "Minnesota money launderer charged with funneling $750K to Mexican cartel - FOX 9 Minneapolis-St. Paul",
-          "src": "FOX 9 Minneapolis-St. Paul",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlRFU1F2elhORHNEMkJrOG9iYklGNzBaSTZFRXRTN1NHcTlvcTI2Yjllel9uNDI0OXpxOW1ibGFndnl6VnZtRl9qb3JlTGVPR0k5OGlrdXVJek9kXzNzV1dVX2RXQVZpWkR5ZkhsLXY3RHU2alplNmlCd09MN3hfcmo2a2VUYmVUVkpBYWsyZFpBcG96WDQzWTJSV0EwLWhfQ2tR?oc=5",
-          "lang": "EN",
-          "pub": "Tue, 25 Aug 2026 07:00:00 GMT"
-        },
-        {
           "t": "KP George’s money laundering trial to start after appeals court denies bid to remove Fort Bend DA from case - Houston Public Media",
           "src": "Houston Public Media",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUVVESGFweUhRLWl1NnNhTHBJVmFCRHQzMkxDcncxUHRFdFRrdk95YThPV1M0Um1pcTZ5UkV3ZnhicnVOaUVNNVJybnBNcUVHbWdFU2RXU1N5MkVUc2lfeExGNEdSbzVvQXBEaGswNDJqRWhmU19hMVdoamtGb1FuVTdyMGxTYnE2V2g1c1BXRVl5UE9fSWJUN1Q4NW5obFQ2czVWbEQtcGdKcWJYR1FsZUFPOTFrd1JrUWRBaHFyQWhkRmJHZjFlLS1xbk50d0ZOdUHSAdoBQVVfeXFMUGMxbkdQUU55ZV9mMHd5Qll3Z2c4MGNYdmUwQ19lUk56aURLcWV5Z0hzS2NMaUVsLXFtM183LVIyTGpYalNBd25qU0hnb3M1Qnd1WWJjTzJWM21na2JVMmF0c1h1RFBJdTVwd0QtWlNmb2d1OFBUaHdydllBdkxVYXozel9mWGYxREptZkRWX0FILXdEczlldnIyVnBQWkhoY1JPUHJCWnFSZEhldmZET0c5eEZNbUVYdXhIS1ZRdl95NDZvVmZ1M1lmSDZ3NEZQYzR3ZEE5WkNRUGc?oc=5",
           "lang": "EN",
           "pub": "Mon, 09 Mar 2026 07:00:00 GMT"
+        },
+        {
+          "t": "21-year-old charged with human trafficking, money laundering linked to Bellevue party house - MyNorthwest.com",
+          "src": "MyNorthwest.com",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsUEI1amJLS0tKOVpuWWpMTkZYbG1sMW5sT2M4MDVIby1seUhqcEI5WnBSVms0U2t0cUxkUTBXbUlZUkpBaFhROFg5S0NkVUpic0RpcmpEUUk0RVF5V2FFbnZMcmVQV0hFbTQxNmFtWnJpZjV4V0xB?oc=5",
+          "lang": "EN",
+          "pub": "Mon, 08 Jun 2026 07:00:00 GMT"
         },
         {
           "t": "Federal agents in New Mexico seize $2M in cryptocurrency as part of money laundering investigation - Santa Fe New Mexican",
@@ -407,7 +428,7 @@
         "특금법",
         "FinCEN"
       ],
-      "news_count": 3,
+      "news_count": 9,
       "struct": 45,
       "hits": [
         {
@@ -425,6 +446,48 @@
           "pub": "Fri, 04 Dec 2026 07:40:10 GMT"
         },
         {
+          "t": "유령 상품권 업체 운영하며 930억여원 자금세탁한 일당, 검찰행 - 경기일보",
+          "src": "경기일보",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xWE52Z1BNaUQzZkU4TW5UVTdfcGVfQkZWS1l5TFBwb1pScUNwNlpjSW9CLXEtSlZyd19TNFBabjVQY09pWWN4RjNQa1QzbkRyWVQ3NkN5MlpXb2M?oc=5",
+          "lang": "KR",
+          "pub": "Mon, 14 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "t": "유령 상품권 업체 설립 후 범죄수익 세탁해온 일당 검거 - 기호일보",
+          "src": "기호일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EY1AtNndabVVURUFVdWtoaE9VQW9LVTFadWlRYndjWWVtcHRCQ1NqQlhPYVZoNFZ3OWpER2xUSmdoS2VSQ2RJa2k0TnE5cUQ1cUJ1bUhLU1JKM3FnNWRKY3plZ01heVQzUVVOWHJsTQ?oc=5",
+          "lang": "KR",
+          "pub": "Mon, 14 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "t": "허위 상품권 업체 차려 415억 범죄수익 세탁…조폭 등 22명 검거 - 동아일보",
+          "src": "동아일보",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81cWllaGN3LXhxenlOazcxU3BLZVBVaTkydDdzUTJWM3FPUzkwUTIwTHNSczZ1NkNuWjdBUWlfWVZFZ2U2eWZMZHRSZFgxak5zNmdsQk5Rc3R1LU9mSlkzdXNNaXBDUHB4RUtRUThUNmZSNEN4RUHSAWZBVV95cUxNcTEzQ0IyYXM3QzBIeExJQTNaYzdibEw3a09FUmE0N2RlQmNOSXR2RlZkVzQxZXJhSFRTN1Nqc3R2NkEzZXhkajc1MjNYVFlNbHprSVVpTHBNdnlaYXlWNDQxelAyamc?oc=5",
+          "lang": "KR",
+          "pub": "Tue, 30 Jun 2026 07:00:00 GMT"
+        },
+        {
+          "t": "유령 상품권 업체 세워 범죄수익 934억 세탁…7명 구속 송치 - 시사저널",
+          "src": "시사저널",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyZU9xV3E4WDNzamdKdGoxUUZ0X0F0dEVNX3ZGdWplMEx1bE9kT1lYSlJWeEJwZ1RGWUpkME84YnQ3d1hwTXZwNUNYOFpfYXVjMVRfSW1UaEt4UHdmUm1tOWFPdTZGUlM5M2sySk81UdIBc0FVX3lxTE9WRWltSHBxTk9zRUtQMzFqV2RnY1V0dmJPZ3BwN3ctSGQ1dUM3aE16Qjk1SmM2djVXMWh6d25CM09pRHRneGNQNU90TC1BN3hjQ0FLZXdUSE1QME9Ld3lOYUNqb3czU0Y3X1dhWm5ScXV6WXc?oc=5",
+          "lang": "KR",
+          "pub": "Mon, 14 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "t": "상품권 거래 위장 범죄수익 200억 세탁… 전직 경찰관에 징역 10년 구형 - 한국일보",
+          "src": "한국일보",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQY2hUWVFhUy1wd19SSGlWd0o0Rm0yZ2dKU3IxcldNQTY5YXdxSlZyYnlDZnlaamdxcWJxM0laajF6OG1xQUtEd2R2ZkotcFczT0Z1T3VvZ3NIMC01REVpNWF6c2NldURJMG9BUEFB0gFzQVVfeXFMT2w3SUFPZ2JPMURTOEpsOHc3NDl6MVRKUTlXbnBQbDNBeXNmYVVBczd5NFJueDFYc3o4dHZERUJ6aG9HQUFKWFlKTmNnNmZIQ0NkaFo2R1NuOGpYb2dfeGdLaXVIOGViMnNXS2JSVHhKcDJyQQ?oc=5",
+          "lang": "KR",
+          "pub": "Mon, 14 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "t": "유령 상품권 업체 세워 ‘범죄수익 900억 세탁’ 해줘…7명 송치 - 한겨레",
+          "src": "한겨레",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLYXNtWmFYcVNzdE9iaGhXNGQwZWpLN1JWY0g0b0NaUENIWnVOT3c5SktnNmw3amVfbFNDQ3JfU3VHTzNsZUN0ZURzVGw3OEl6ZHF5b2JEYmgyanpQbHVpV1pKYw?oc=5",
+          "lang": "KR",
+          "pub": "Mon, 14 Sep 2026 07:00:00 GMT"
+        },
+        {
           "t": "대출 미끼에 통장 넘겼다가 피의자로···상품권 파고든 보이스 피싱 - 여성경제신문",
           "src": "여성경제신문",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ETWNnYXo4VWpwQ3duVnE5TFl3S083STVBZG8tRUtFQUl6Q25FN213ZEtLUkc1U1R6eTl5VzRLeXdFR2dCZ3AybThfY0ZaWmdBSkQ4ekRPdVNER3RwQzBWeWVGUzRTLXBZMlc2eGNVSkM5QjDSAXdBVV95cUxNeTA2TEdLNmhHakNMODkyNi1HcWZKdmxkNl9lX09vV19KUExua0R2MWdwTGVkanBVaHdsOFNiU0V6RTdNdXo5R0RoWlVheXUwNGtJd2FzUlpTZGlnLXNOdVJ6dFJCZDhKVmhLQnZWY3FyUGh2bVZsTQ?oc=5",
@@ -432,8 +495,8 @@
           "pub": "Sun, 09 Aug 2026 07:00:00 GMT"
         }
       ],
-      "news_score": 1,
-      "total": 46
+      "news_score": 3,
+      "total": 48
     },
     {
       "name": "변호사·회계 등 전문직",
@@ -441,9 +504,16 @@
       "flags": [
         "FATF"
       ],
-      "news_count": 6,
+      "news_count": 7,
       "struct": 40,
       "hits": [
+        {
+          "t": "마약·도박 등 범죄 자금 추적 강화… 변호사·회계사도 자금세탁방지 의무 - Chosunbiz",
+          "src": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUUhGN2c3RmFubWQwbklMZVNsZkdEZjhwMjVudVJucFpaUHFaVEV6LVFfVHpHMnRoNTZZWHhtc3VzQmp3YUFpUWNiaDFYM0NMaDFaRW9EcUZQUnp2ZWlYZGQ5eXNCcFM5eFBHM0lPenFIalJMWGhJZy1wSGhHRmRwTNIBlAFBVV95cUxQdDJ3VUJtU0htMnVMeUFRd2s4amZObHBJbC14bjJpYm9WNnFMUXl6UlhpdDBlaVFkSEZlS0NHZ1g4Ung0cVFCeDdRYUUybjlhTXYxQzEzbzFTeTc1dk9ELWtpSFplSmJ5TXl2cDQwMkZ4ZXo1QjVXYTY2ZGVlRHVKWm9DanZzRXlCSTY2ZEZXWFBzVmR1?oc=5",
+          "lang": "KR",
+          "pub": "Wed, 16 Sep 2026 07:00:00 GMT"
+        },
         {
           "t": "\"계좌 풀어줘\"...간 큰 보이스피싱범, 변호사 끼고 금감원 민원 - 머니투데이",
           "src": "머니투데이",
@@ -466,18 +536,18 @@
           "pub": "Fri, 02 Oct 2026 07:00:00 GMT"
         },
         {
-          "t": "Bolivia's attorney general arrested on drugs, money laundering charges - France 24",
-          "src": "France 24",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNjIyRFBNNms0N19YYmZiOElfSXBnbnhES1pwNTcyMC0tdjk1aVd4ZGZsYWhUcVNQYUxwQUhJUC1adVRyczZrZmszRUFta1ZFd3MtS1dJbjZnNGdDakhFNkxiTno2bmRxdEtzejJlZUhwaWpUejZ1M1g0eExmd0JvM0NyM2gwc2ZwSFV5RHg0aWNfVkN2MVNYdHpvalpOUnY3Z0Z5UTJSMzBPUFpZLUZCb2FoUENZRDhUQ1JoT0FuSm1WM002VUVMZnBacTU?oc=5",
-          "lang": "EN",
-          "pub": "Thu, 01 Oct 2026 07:00:00 GMT"
-        },
-        {
           "t": "Lawrence mayor charged with money laundering, his lawyer crashes into parked car after arraignment - WHDH",
           "src": "WHDH",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTWpoaW9aVzBkMWlrY3RObTJWbmR3cFhRcUpmejdDOE5lZ1NicFZXemRyRXNfYkhUZkRxZmg2NmFjckVqR2thTGk4QzhJdU1DbXJoS3lHc29XRjhSUldXRDhzelBOdFYxdHF4V2V5N0lwMUQ2SEEtd2xSQ1dMVHhzRkQ0N0JIY0ZfbXF1T0FQUFVtZmRESGItUzloRDlZaER2Y2xnc2tJQmlRZWQ1TmZDSVd0WEhMOGJfek51Qw?oc=5",
           "lang": "EN",
           "pub": "Fri, 14 Aug 2026 07:00:00 GMT"
+        },
+        {
+          "t": "Bolivia's attorney general arrested on drugs, money laundering charges - France 24",
+          "src": "France 24",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNjIyRFBNNms0N19YYmZiOElfSXBnbnhES1pwNTcyMC0tdjk1aVd4ZGZsYWhUcVNQYUxwQUhJUC1adVRyczZrZmszRUFta1ZFd3MtS1dJbjZnNGdDakhFNkxiTno2bmRxdEtzejJlZUhwaWpUejZ1M1g0eExmd0JvM0NyM2gwc2ZwSFV5RHg0aWNfVkN2MVNYdHpvalpOUnY3Z0Z5UTJSMzBPUFpZLUZCb2FoUENZRDhUQ1JoT0FuSm1WM002VUVMZnBacTU?oc=5",
+          "lang": "EN",
+          "pub": "Thu, 01 Oct 2026 07:00:00 GMT"
         },
         {
           "t": "122 Arrested in ‘Operation Spring Cleaning’ Crackdown on Human Trafficking Across Ohio - Ohio Attorney General (.gov)",
