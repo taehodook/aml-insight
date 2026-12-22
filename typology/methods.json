@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-20T10:15:44.417789+09:00",
-  "today": "2026-12-20",
-  "total_news": 882,
-  "kr": 589,
-  "en": 293,
+  "generated": "2026-12-22T12:27:08.670034+09:00",
+  "today": "2026-12-22",
+  "total_news": 871,
+  "kr": 579,
+  "en": 292,
   "methods": [
     {
       "id": "crypto",
@@ -16,13 +16,31 @@
         "트래블룰 회피용 분할 송금"
       ],
       "sql": "-- [테마룰] 가상자산 환전 세탁: 거래소 상대 분할·연계 거래\n-- 파라미터: :임계=10000000, :분할건수=3, :창구시간=24 (시간)\nSELECT t.cust_id, COUNT(*) cnt, SUM(t.amt) tot\nFROM   t_txn t\nWHERE  t.cp_acct_no IN (SELECT acct_no FROM t_vasp_acct)  -- 거래소 계좌 목록\n  AND  t.amt < :임계\n  AND  t.tx_ts >= CURRENT_TIMESTAMP - INTERVAL ':창구시간' HOUR\nGROUP BY t.cust_id\nHAVING COUNT(*) >= :분할건수;",
-      "count": 187,
-      "auth": 44,
+      "count": 192,
+      "auth": 50,
       "hits": [
         {
           "t": "\"해외 스테이블코인 상품권 거래 확대⋯자금세탁 악용 우려\" - 아이뉴스24",
           "src": "아이뉴스24",
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TcEdGVHRNWXN4VDBLeXRQSjY2TGxyZENLOGlWVGFzMW5pVTNZQy1hNERUdmh4U2s4WXZCUlh5SFpjQ3RKQTZxRWN5Yw?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "금융연 “해외 스테이블코인으로 국내 상품권 구매, 자금세탁 우려” - 디지털애셋",
+          "src": "디지털애셋",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xUk1JZkFOd0VHVUgwYjdzb2pIZ1I2bEhYV2lXWHlrUkMzTTJ4VW43bUM3VG1qVThxZEtBengtc3NCYU4zV2p6anVGQm5yUDM1Sm5DUklkN3RoRzY3c2E0Y1J0VnUtbGo3MVhHSWoxRERfdw?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "\"코인 알바인 줄 알았어요\"…들통난 100억대 보이스피싱 자금세탁 조직 - 머니투데이",
+          "src": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fX1VhdUdGZkFfVlhvd1dMWktzN3A0NURkcWlBS2lHZmFmSmhQVjVaWU5ReW5zV2xTU3FwZ0NsdzFERVZDZWJiNVhaOWZYOUQzRHZtMFNzQXJRMzV5SnExbF9mUHVBdzBVSXZ30gFwQVVfeXFMT2Z2c3FtSmR5SjVwX0RnLTdlcEw5bThRNWE0Z3o3dlpqTy1aTnIwdU1xSUZaQmMxWFpMOFh0eGZsTWQ2N0hzUVlyVTNydG1icThlcVB5T0d0QnBGc29ZWmpYLU1QX2s0OFVZUHBZdWNueQ?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "캐시앱 운영사 블록, 비트코인 자금세탁 통제 실패 인정…9억6,400만 달러 제재 - 제민일보",
+          "src": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MSms1MmVWWVN3Z0NFcXlvdlF1dmpwaHlCTFRySlJJZ2hLck5NX3V0bmYzRkNzTVZ5OFdvYTI2TldPckNHNHhQNGxLYzc3dXpyX0lBY2ViZFJFWjFLWUJFTVowNmR4Smc?oc=5",
           "lang": "KR"
         },
         {
@@ -38,18 +56,6 @@
           "lang": "KR"
         },
         {
-          "t": "캐시앱 운영사 블록, 비트코인 자금세탁 통제 실패 인정…9억6,400만 달러 제재 - 제민일보",
-          "src": "제민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MSms1MmVWWVN3Z0NFcXlvdlF1dmpwaHlCTFRySlJJZ2hLck5NX3V0bmYzRkNzTVZ5OFdvYTI2TldPckNHNHhQNGxLYzc3dXpyX0lBY2ViZFJFWjFLWUJFTVowNmR4Smc?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "코인 알바로 위장하고 텔레그램도 조작…100억대 자금세탁 조직 적발 - 머니투데이",
-          "src": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fX1VhdUdGZkFfVlhvd1dMWktzN3A0NURkcWlBS2lHZmFmSmhQVjVaWU5ReW5zV2xTU3FwZ0NsdzFERVZDZWJiNVhaOWZYOUQzRHZtMFNzQXJRMzV5SnExbF9mUHVBdzBVSXZ30gFwQVVfeXFMT2Z2c3FtSmR5SjVwX0RnLTdlcEw5bThRNWE0Z3o3dlpqTy1aTnIwdU1xSUZaQmMxWFpMOFh0eGZsTWQ2N0hzUVlyVTNydG1icThlcVB5T0d0QnBGc29ZWmpYLU1QX2s0OFVZUHBZdWNueQ?oc=5",
-          "lang": "KR"
-        },
-        {
           "t": "DAXA, 가상자산사업자 자금세탁방지 교육 - 전자신문",
           "src": "전자신문",
           "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BRWR4bG5YV2VSZ2QxSHMzUHZKUE5sSWxwZ0NGV0Y3dTNIYnRqNzZqZ0ZZRHJSMW1wUEZCeHA4U09zSVNPVXZDT1lWcE9idw?oc=5",
@@ -62,15 +68,9 @@
           "lang": "KR"
         },
         {
-          "t": "8천억 대 도박 사이트 운영...테더코인으로 자금세탁 - YTN",
-          "src": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zUTNjaHdBUmFEQjF4S3R4TW1wNTB0UGZyc1pmYkZxLXJUV1NRMlFWSDVlZ0kwMzRfVWVNMVdrRDNESTBPaTloTzVMek0tSnJtWGpTZEppU0dwUEFNUnc?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "멕시코 가상자산 감독 미흡, 국제자금세탁방지기구 지적 - 토큰포스트",
-          "src": "토큰포스트",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxMUlOUVQwTFU0RUNuemtsVm9mdjJ0STlJZnVzanVwN0ZsdnJlVGNqX2FUM0NQTG9xM01zakRscjllMUZlc2hXbG5BaUJjYVRzVXJXZHdB0gFbQVVfeXFMTXIxZ1dHMzRLZHg5d1Y2NWs2UnRETFRMdkl2eWdmQ3FnNndpaEFwY24ySnhQcFRITUdUbkhOT2ZWN0pFLXk5UklwYjl0VFJfbE5GRHdFaTQ5Q2F1cw?oc=5",
+          "t": "“가상자산 지갑 위험·의심거래 잡아낸다”…람다256, 자금세탁 감시 플랫폼 출시 - 디지털데일리",
+          "src": "디지털데일리",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8weU1xOXZpeXo2MzF5SUpzVmRRRjlkTlZvRklhQjlLMDBZVC05YVJIUTdFODZzeWE4NmdlNHV2dG9JSmZUYTF0djQ5UE1fcGhyT3NsckhKbVVxTzhFNGtoS2tB?oc=5",
           "lang": "KR"
         },
         {
@@ -93,15 +93,9 @@
         "수거→코인 환전 연계"
       ],
       "sql": "-- [테마룰] 보이스피싱 인출: 피해신고 연계 + 즉시 분산 인출\n-- 파라미터: :분산분=60, :인출건수=3\nSELECT t.acct_no, COUNT(*) wd_cnt, SUM(t.amt) wd_amt\nFROM   t_txn t\nWHERE  t.tx_type='출금'\n  AND  EXISTS (SELECT 1 FROM t_fraud_report f\n               WHERE f.acct_no=t.acct_no\n                 AND t.tx_ts BETWEEN f.report_ts - INTERVAL '1' DAY AND f.report_ts + INTERVAL '1' DAY)\nGROUP BY t.acct_no HAVING COUNT(*) >= :인출건수;",
-      "count": 152,
-      "auth": 68,
+      "count": 142,
+      "auth": 62,
       "hits": [
-        {
-          "t": "공소청 '보완수사'로 보이스피싱 자금세탁 조직원 5명 덜미 - 연합뉴스",
-          "src": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uYUNqcHV5eUNDdjdiam5zR2RraFl1MGh1czl4dEc3Q21PMExEOVlYUUNadVFXQ3VTeTltbE1SRXRGYkhWUno3SkNncmtraWRaa2VhbjM1NkhWZVXSAWBBVV95cUxQNV96aHJHc2ZFQ3l4LTJsRWI4eDNobllPUjZYUm5MSDJFbGllbkNQTmVIMzNkSzNNTHVkOGtaQVNPRjNRU0lTb1AwUERVa0tyMnFKV1pnMTJ0cEx2S3hLT1g?oc=5",
-          "lang": "KR"
-        },
         {
           "t": "보이스피싱 자금세탁 총책 중국서 송환해 구속기소‥조직원 5명 적발 - MBC 뉴스",
           "src": "MBC 뉴스",
@@ -115,33 +109,27 @@
           "lang": "KR"
         },
         {
-          "t": "中 밀항한 보이스피싱 자금세탁 총책 구속기소… 100억대 세탁 정황 - 서울신문",
-          "src": "서울신문",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SNjNHSjVvZWtBMVQtZG1zbTJBcFU2aGlPdV8tM19jSmI1NTdQTmtyTVhXZzVPNHJRRmh6ZzVhbEtxVGhXQ1EzUWxlNEl5ejJtXzJlZlE2MEdGQ1RHOVVpZFpqUkVKWXFTMEwzdGs0OA?oc=5",
+          "t": "공소청 '보완수사'로 보이스피싱 자금세탁 조직원 5명 덜미 - 연합뉴스 한민족센터",
+          "src": "연합뉴스 한민족센터",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96NXdYOW05QW9nOE9jRzlSTnFUUUF2UjJWc2EwRnNVTzdMb0I0T1RUaWRfQWxTcU5GWW4zSGtNYUhEWVZTWmZ6c2pVMnNqUHJneEk3cGRUdlB3UW5QT0Z5a200WXE5RDZvVzFtV3Q4NGEwbVBE?oc=5",
           "lang": "KR"
         },
         {
-          "t": "100억 대 보이스피싱 자금세탁… 중국서 붙잡힌 총책 구속기소 - 한국일보",
+          "t": "100억대 보이스피싱 자금세탁… 중국서 붙잡힌 총책 구속기소 - 한국일보",
           "src": "한국일보",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHdWh2T2d0dE9iWGxldFBRY1hYNVdtXzNKUFR1UUZrbUU0S2VZOGI1UmpnU19ZVzBtVWowdm5rZjVnWUZkWHZPc3RXOEZ4S0twWEN6N0oyTkl1WU41N0tnRGdlMFZpNVFYSHdUUm530gFzQVVfeXFMUEFNWFFLeEpxNDNlU29pdVFVWWktWnVTZDBaOExXTHBITUFTSC1RWlFMRERjX1JhMXB5emZPR29zRXJhamNsVXQ2S0haenNEd2ljMWF3UmVfbjRlN0tVMHdDdC1EQmppNGRXSDVfQ0E0SHo4Yw?oc=5",
           "lang": "KR"
         },
         {
-          "t": "'100억원대 자금세탁' 보이스피싱 총책 구속 기소…中서 강제송환 - 아시아경제",
-          "src": "아시아경제",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ock84cnZlUnY3U3BNTEx2TE5qRVV5Vnh1N1Mya19sQVduWlBfc1dGcWR3UkRuZW9ER215TDdyRkRHTjVMc0NxUUNfRlVCbG1tcnFXUWR5dTNnZ3puc3luNg?oc=5",
+          "t": "\"코인 알바인 줄 알았어요\"…들통난 100억대 보이스피싱 자금세탁 조직 - 머니투데이",
+          "src": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fX1VhdUdGZkFfVlhvd1dMWktzN3A0NURkcWlBS2lHZmFmSmhQVjVaWU5ReW5zV2xTU3FwZ0NsdzFERVZDZWJiNVhaOWZYOUQzRHZtMFNzQXJRMzV5SnExbF9mUHVBdzBVSXZ30gFwQVVfeXFMT2Z2c3FtSmR5SjVwX0RnLTdlcEw5bThRNWE0Z3o3dlpqTy1aTnIwdU1xSUZaQmMxWFpMOFh0eGZsTWQ2N0hzUVlyVTNydG1icThlcVB5T0d0QnBGc29ZWmpYLU1QX2s0OFVZUHBZdWNueQ?oc=5",
           "lang": "KR"
         },
         {
-          "t": "공소청, 中 밀항 보이스피싱 자금세탁 총책 송환·기소 - 아시아투데이",
-          "src": "아시아투데이",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KbjZRWV9XSDNsa2lPc3JhUmRUc0VsTmFST1M0Z19CT0NjcW9sTEFCSWhNSkFiTkY5MXVTOGtrZXlLNlNMOHBxNVRWdHhwOUVsc1JlVGgxYjIwcjRNc2NCUVZENUI0eGVzdmJyc0hn?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "中 밀항 보이스피싱 자금세탁 조직 총책 구속기소…100억 대 세탁 의심 - 뉴스1",
-          "src": "뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13UWNmS01JRndiZnFOX2c1ZjQwZnJDcnViZGRzUkVtUHZNazFuUG54QUsyVGJQclRSR1NkbG80WlVoUHpKenoySW52UXhoeXhFc1g3dkZseUVveE1pbk5ucEloYkM?oc=5",
+          "t": "中 밀항한 보이스피싱 자금세탁 총책 구속기소… 100억대 세탁 정황 - 서울Pn",
+          "src": "서울Pn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXE1V01HQ01QN1ktZm4zRThZbVljYUtLYWlSUW9Bbm9lVVdnUmYzaUlKSUpWdEdXQ2c3TnFEaElMandablhESm9OeTZHcHlFb2xDOFVDd2h0RDh4UWJFdUtxWkdKQlpzOU5RSjNQcWJoVzQ4WjA2Q1BvWXY0dzlaeVRiNGQ?oc=5",
           "lang": "KR"
         },
         {
@@ -151,13 +139,102 @@
           "lang": "KR"
         },
         {
-          "t": "'100억대 자금세탁 혐의' 보이스피싱 총책 구속기소…중국서 강제송환 - 파이낸셜뉴스",
-          "src": "파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrWFpYSXVSTFJtYmhWdy02ekxiNmRFd2ZvWWVlS0lmbGQtN0x1RlJSOFJRdmh5REMxR2oyZFc5eF9RbXJzXy1ramFrZUxrVU93SXNsb1MwU3FOZw?oc=5",
+          "t": "피싱 조직에 속아 가상화폐 환전 연루, 우정도 '흔들' - 뉴시스",
+          "src": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzUXB3ZklCcVNyWEQ0Q0lvS2NtVUVhbW14dkRoT0JVTUJxR2x4THpUVy05eDk1aTB2YzhHb2lEUlhaYnNac3JubXZ1cFBQVVFVY2M1Z1RreWw3enQwc09nM9IBeEFVX3lxTE1yWHdWbjhIVkhTTEdrYzc1SHREOFRac0VaUUpYa0w1dC14eWNqMlVybTNyVHBOWnYzSVZzUzZrMDQtOEo4cFhNTW9KU0w1bE8zbUxhSS1LaGJsNm9pRktGM09nSHFQWnZkUC1SY1p1S1VJaDRXbkRxbw?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "보이스피싱 피해금을 전달했다면? 사기죄부터 범죄수익은닉규제법까지 - 로톡",
+          "src": "로톡",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42dFA4RjQtZVJfc2ZNdXYyeFI5cTI5Nzg1dVdqYU93TllvdnhBazhtSU5lN0hvQ2I1MkZvREQ0UlBWWHJST3lVVl8wemFvUGs?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "'보이스피싱 자금 208억원 세탁' 전직 경찰관 1심 징역 6년 - 연합뉴스",
+          "src": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01Q0NWajI3TnJGT1J4bUhxbTJsV1hYNWNkOEV6aVJSTlh4OThGMWlkbEVtVUtDSHRCWGdUR0hjek93S0lVME4tdTNCcTV1SDBpQ3V2YnVBRlY4aGPSAWBBVV95cUxNV1ZRbm80bUI2OG9VYXRLbzFxeFU0S0E2blJIRFowTGs1VVROTEcxT3ZyR0FuYzVJTVVsZlhFX29PTDZsMWVobWV3emF1c2N1ZTVFdTBYdWlrZlpFX3h4LWI?oc=5",
           "lang": "KR"
         }
       ],
-      "score": 81
+      "score": 77
+    },
+    {
+      "id": "mule",
+      "name": "대포통장·차명계좌",
+      "sev": 3,
+      "why": "제3자 명의 계좌로 자금 출처와 실소유자를 단절. 거의 모든 자금세탁의 1차 통로.",
+      "str": [
+        "신규 개설 계좌의 즉시 고액 입출금",
+        "계좌주 연령·직업과 거래규모 불일치",
+        "동일 IP·기기에서 다수 계좌 접속"
+      ],
+      "sql": "-- [테마룰] 대포통장·차명계좌: 신규계좌 즉시 고액 회전\n-- 파라미터: :신규일수=30, :고액기준=10000000, :건수기준=5\nSELECT t.acct_no, COUNT(*) tx_cnt, SUM(t.amt) tot_amt\nFROM   t_txn t JOIN t_acct a ON a.acct_no=t.acct_no\nWHERE  a.open_dt >= CURRENT_DATE - INTERVAL ':신규일수' DAY\n  AND  t.tx_ts   >= CURRENT_DATE - INTERVAL '7' DAY\nGROUP BY t.acct_no\nHAVING SUM(t.amt) >= :고액기준 OR COUNT(*) >= :건수기준;",
+      "count": 96,
+      "auth": 48,
+      "hits": [
+        {
+          "t": "전남경찰청,범죄자금 세탁 및 대포통장 유통 일당 검거 - 내외통신",
+          "src": "내외통신",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TUjVzZHhPWTZ3TFpTamEwVDByNHAySDVlZC1DXzhYV0ZVdHprZzZnN1ItdVk1MGxhRkhmN0FlWVRxSUJ4NHNFV0N3dzVXejlWaDhOc1ZZSzRONGtzRFhmbDRiN0g4dWh1SUE4?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "해외 사기조직에 대포통장 유통·자금 세탁 일당 9명 검거…5명 구속 - 전남일보|진일보",
+          "src": "전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Nb2p2LXhRa0N3cmY4cVFqSkRhTEFud1lMcmxVRzNxaFMwc05pRmhkZEI5Ni1PX0J6ZWtnY1h5U0dTbVV6UkxxY0s1RHdMWmxTNEN0TkdBeUhBdU5HV1ZHbzRSODgweGxWQVc1S0h5Yw?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "범죄자금 세탁 및 대포통장 유통 일당 검거 - 전남투데이",
+          "src": "전남투데이",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWdHpoR1p3ZFRBaUthT3h2ckxYeTFfNE5RdEJ2YnJrdmNnTGFZcjI5ZTJma1JKNjd3ODU5dTBhVnBpMTZxV0xxS1lrNG0zeXNGOUk5YTg0VV9DUG5TUHNkbWtaYw?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "대포통장 유통·범죄자금 세탁 일당 검거…5명 구속 - 문화일보",
+          "src": "문화일보",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5QXdMUFFvRmtrUHdnMjU0M1BqdmxVVUl3dWF5d2stQ1NyUlZCZGQ1TEllVmRPbGo1S2QwZlNKLVhhTk5VYWdZeVZaNWpKV3VJ?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "필리핀 사기조직에 대포통장 공급·자금세탁…‘MZ조폭’ 등 9명 검거 - 쿠키뉴스",
+          "src": "쿠키뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pS2s4MEp4c05iLW13dmFoZy1yX0NnaXpfR1FSLUNHZUtiYTd4UkVGY1ZDa3BORURoeXlaQmpfYjhoNDh0am5SZHJCN0pzM21sUmZZaGhqVDFrOW5DQ0ZhUFJBQQ?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "전남경찰, 대포통장 유통·범죄자금 세탁 일당 9명 검거…5명 구속 - NSP통신",
+          "src": "NSP통신",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aQUpNdHlEQjhBN21PcDRSUDAySWpIR3p3NGFNRDNBYV9yeUVuZFBYdVlveW54QjNvcE5NT1pyTFZzaC1BTkl2N0QwODNscXRZRUlWR1puVXd4UVFQNTR1Sg?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "필리핀 사기조직에 대포통장 공급·범죄자금 세탁…9명 검거 - 아주경제",
+          "src": "아주경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HWGRuZVBIVTBKbUhoeDB6elFNeUh0aFRfeHZMZ0xLdHRoR1dXVXBDbDFNUlBoYjl5UkdraXpnYUgtb3lGUDRKWHcxMXF3M0pyNzVWcXhTemExQdIBWEFVX3lxTFBiS29JTjRNbDB0OHFGUGY3U0UyQTVrM2I4VFRmdkdnY0NTS0VKRERVSndZZDh0NVJuU1VjTmxMTTZ1dFFNbDV4LVp5REZpLURGMHIzb0MwWUE?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "'사기 범죄수익 대포통장으로 세탁' 20대 일당 일망타진 - 뉴시스",
+          "src": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vZHZsWHRkdXh1QjZ1aTdkR2F5ZE1sRnhFWXZ2QVRyYW82Z1k4SHpHXzVrcHhpV0MtLW54VzdNWlRtYWNGWnFpT1JzRlBCUEszN1lrQ2NmRXBaQVNPMVhKWNIBeEFVX3lxTE1CQXY0THlkUHY5WXdQVkRIQVFhWEpUcmpHZUR0dUdaSjBXMjhlXzBPUGJKUGNDU1BwZmRabEUzbXBYTldHSGpYb1lNeTFoWlZhaHdZRDBpRzV5NVFRbTkyODJPTS03endCVHFXN1Fiaks5SzhNZ1FHTA?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "차명계좌 현금 인출, 법원은 범죄수익 은닉으로 판단 - 로톡",
+          "src": "로톡",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZM3ZtTndxdUlXMUY3RWQ5QXVGY3pFcEw2aG1rOUxsRS1RNVRteE0zU0tBYlRHNmM1ekxLdHpkeTlHT0lfRXFyVTdLWjJMT05VamF6dVVn?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "이체 알바로 계좌 대여, 범죄수익은닉까지 유죄된 이유 - 로톡",
+          "src": "로톡",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11SjRadHNaUURZOE04MXRRSGpoc19CMkVXSlFfdUl4T2hJOHd1d1RUUWg5MjVFUmhCQUZSLW1PSlp1bnlnZjJZSTltcHB2c2c?oc=5",
+          "lang": "KR"
+        }
+      ],
+      "score": 75
     },
     {
       "id": "fx",
@@ -170,19 +247,13 @@
         "다수 송금인→단일 수취 구조"
       ],
       "sql": "-- [테마룰] 환치기: 다수 송금인 → 단일 수취 집중\n-- 파라미터: :송금인수=5, :기간일=7\nSELECT t.to_acct, COUNT(DISTINCT t.from_acct) senders, SUM(t.amt) tot\nFROM   t_txn t\nWHERE  t.tx_ts >= CURRENT_DATE - :기간일\nGROUP BY t.to_acct\nHAVING COUNT(DISTINCT t.from_acct) >= :송금인수;",
-      "count": 94,
-      "auth": 41,
+      "count": 95,
+      "auth": 44,
       "hits": [
         {
           "t": "오늘부터 가상자산 해외 이전 한은 보고…환치기 환전소 퇴출 - 매일경제 마켓",
           "src": "매일경제 마켓",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByNTdRTDR1RHVoSXBDRE8tOEJPdkRyUEJZR1gwM0ktakwxYmhVZ0t5RDZxeEhrdWtxUXY5bnN3QWJYeDlKbVFyTTQxR0NTUC1qdXc?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "보이스피싱 돈을 해외로 환치기해 주면 무슨 죄인가요 - 로톡",
-          "src": "로톡",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwMnAxNnBucFJER2FfOTFJZGpTUXBpM3oxZDMxb1ppVXZSQnVabkUtWmNpYU5iLXlVeW9wYTRLMEJmTGVDeUN6aXZFb0dGU3M?oc=5",
           "lang": "KR"
         },
         {
@@ -198,9 +269,15 @@
           "lang": "KR"
         },
         {
-          "t": "가상자산 해외 이전도 들여다본다…환치기 잡는 외환 감시망 확대 - 서울신문",
-          "src": "서울신문",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hTjZVN2lreS0tWklsMVB6bDRGNU1BSWpTcFdFQjJzZTBYUkw2RTBmT2djMjR3S1lNaUxqWlVzd0dwOG9uUDZHek9FNXdMdjNfN3V4SzlCbDM3UVdSWmtuWWtEaDRPcFZrYWczaElHTQ?oc=5",
+          "t": "보이스피싱 돈을 해외로 환치기해 주면 무슨 죄인가요 - 로톡",
+          "src": "로톡",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwMnAxNnBucFJER2FfOTFJZGpTUXBpM3oxZDMxb1ppVXZSQnVabkUtWmNpYU5iLXlVeW9wYTRLMEJmTGVDeUN6aXZFb0dGU3M?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "900억원대 코인 환치기한 외국인, 강제퇴거 취소소송 패소 - 연합뉴스",
+          "src": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hdjlVTTdoeXJFNkVvd1E3ZG5nS01ueE5Sc2hOR3hWMzhVYVl4WHR0WlIzNDNNakxhTjBiWHd2RlNZeS00MVo4NUVsdmlRWHBxZmNKdFdmZ3BpZ0nSAWBBVV95cUxOcUtQTWV1M1dGd0dGT2FyYUxlamlyQjJVVm1oeGNYMVRoNkUtV3ZPc2VIc0pPa0JKU3FEOGlZQWloaDR3eHNqU2VPOWdVSVhWVVBWUE9kSG9TR0FLV0RXeWY?oc=5",
           "lang": "KR"
         },
         {
@@ -216,98 +293,21 @@
           "lang": "KR"
         },
         {
+          "t": "[이슈체크] 관세청, 가상자산 악용 등 신종환치기 엄단…12월부터 '원스트라이크 아웃' - 조세금융신문",
+          "src": "조세금융신문",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04QmRVWjM0Q2NPWkFLNkpNclBGb2tNOGkwM3AxMGtoLXllbGo2Slh3RnpqQnk4UmZLOEJmd19oRDNPc2tqWmpRczJLMHFqbTFFQkVKYzdGQmtQMlc3STFITXh0dw?oc=5",
+          "lang": "KR"
+        },
+        {
           "t": "환치기·가상자산 편법 송금 등 불법 외환거래 7조2천억 적발 - 한국세정신문",
           "src": "한국세정신문",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00bjYtYVpGQ3VTZEg2cXNnU0w1elRyS0tvWmlLVWswbU9BZDBZLTFReElWRm1pa3ZfWC1KTm11SDRHSXhHY2F4SHYxbFZMTjUxVG9CSExCRGlYcXNCSlNJbWtrcHk?oc=5",
           "lang": "KR"
         },
         {
-          "t": "가상자산 해외이전 한은에 통보…환치기 환전업자는 등록취소 - 금융소비자뉴스",
-          "src": "금융소비자뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01TzMtOGRrZWtDeXpmb1ZDZUpEMkxhRDNkQnZDSmktX0p3eDhXRXhGNmxTM3lRYVBZQjM4cFZIMnR2b3dUeHZBZzhuekQ5RzMxbS1XY0o4S3RRR0tYZkIwNkY4YjdXZ29URHc?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "900억원대 코인 환치기한 외국인, 강제퇴거 취소소송 패소 - 연합뉴스",
-          "src": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hdjlVTTdoeXJFNkVvd1E3ZG5nS01ueE5Sc2hOR3hWMzhVYVl4WHR0WlIzNDNNakxhTjBiWHd2RlNZeS00MVo4NUVsdmlRWHBxZmNKdFdmZ3BpZ0nSAWBBVV95cUxOcUtQTWV1M1dGd0dGT2FyYUxlamlyQjJVVm1oeGNYMVRoNkUtV3ZPc2VIc0pPa0JKU3FEOGlZQWloaDR3eHNqU2VPOWdVSVhWVVBWUE9kSG9TR0FLV0RXeWY?oc=5",
-          "lang": "KR"
-        }
-      ],
-      "score": 75
-    },
-    {
-      "id": "mule",
-      "name": "대포통장·차명계좌",
-      "sev": 3,
-      "why": "제3자 명의 계좌로 자금 출처와 실소유자를 단절. 거의 모든 자금세탁의 1차 통로.",
-      "str": [
-        "신규 개설 계좌의 즉시 고액 입출금",
-        "계좌주 연령·직업과 거래규모 불일치",
-        "동일 IP·기기에서 다수 계좌 접속"
-      ],
-      "sql": "-- [테마룰] 대포통장·차명계좌: 신규계좌 즉시 고액 회전\n-- 파라미터: :신규일수=30, :고액기준=10000000, :건수기준=5\nSELECT t.acct_no, COUNT(*) tx_cnt, SUM(t.amt) tot_amt\nFROM   t_txn t JOIN t_acct a ON a.acct_no=t.acct_no\nWHERE  a.open_dt >= CURRENT_DATE - INTERVAL ':신규일수' DAY\n  AND  t.tx_ts   >= CURRENT_DATE - INTERVAL '7' DAY\nGROUP BY t.acct_no\nHAVING SUM(t.amt) >= :고액기준 OR COUNT(*) >= :건수기준;",
-      "count": 92,
-      "auth": 36,
-      "hits": [
-        {
-          "t": "차명계좌 현금 인출, 법원은 범죄수익 은닉으로 판단 - 로톡",
-          "src": "로톡",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZM3ZtTndxdUlXMUY3RWQ5QXVGY3pFcEw2aG1rOUxsRS1RNVRteE0zU0tBYlRHNmM1ekxLdHpkeTlHT0lfRXFyVTdLWjJMT05VamF6dVVn?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "이체 알바로 계좌 대여, 범죄수익은닉까지 유죄된 이유 - 로톡",
-          "src": "로톡",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11SjRadHNaUURZOE04MXRRSGpoc19CMkVXSlFfdUl4T2hJOHd1d1RUUWg5MjVFUmhCQUZSLW1PSlp1bnlnZjJZSTltcHB2c2c?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "대포통장 제공자 폭행·협박해 돈 빼앗은 30대 징역 6년 - 경남신문",
-          "src": "경남신문",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QR0NPWERqczNzY2ZONVctZlQyVWhqQVZDREwwWkU1ZXRZUF9XY0dpVmQxWktyQ2NHQ3BwSjE2ZERhV3pxcnZ3MzVMYWtSQks5Vnl1MnRDcjlLN1Zfc2UzODFNcFc1czl5RGdj?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "[알아두면 쓸모있는 법률상식] 대포통장 명의인에게 보이스피싱 피해금을 청구할 수 있을까 - 투데이신문",
-          "src": "투데이신문",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMUUZ0bFRlU3RiWVVqWmotWFhNMk1kcHA2Wmxabnd2MzMwdTNFOVZLX2JuQmFXSFNfNUxxX0RqMWNDQXFmMS1nTDBEQzhWTmRvc2Q0M3lDaENUVEFZWXdTeEllRFUtQmQ4d3pz0gFvQVVfeXFMTXBYVENGX1BuQ2NEZ1hpcFg5a2lKY0xVbmFpMEpPdk5rLUhiQ1pUeWliUjByTXR0dFZkR2NWTHptM3Z2cEF1MmVLaE9aaFVRaFdUZGRBMkdKUS10X2RJWC1heExOenRUSnZ6Nnc5ZG9z?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "[내 이름은 내 인생이다] (16) 보이스피싱·대포통장·사업자 명의, 한 사람의 이름에서 만나다 - 이택스뉴스",
-          "src": "이택스뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5dm1hbXMySlF3WTJVbGo3d3ZDcWRPMk5BOUlyV0JvWnQxbDljMTY3cjZPR3pZRUtCZnJfU3B2OU9CLUwzbE5HYUIwMVkxZWk1X3RNcnB1aWF3LUNxS0xVajFoMVZtOGNzMXc?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "대포통장 조직 가담해 폭행·협박, 돈 빼앗은 30대 징역 6년 - 뉴시스",
-          "src": "뉴시스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1acDFLZ3FXLVBzbTN3OU9jN05RcE85QXVMY1hZeW5rb29VbnlVZUg2bG9LMF9POXFHN0RicU1uYm8ydTFDSUhrb0sxUjlIMlQ0TTdhOEljajBYYVh1WXBNbtIBeEFVX3lxTE52NVFVWWNiZkU2OEk5NUhJTThOU2JCeUxNOG53M3pMOGJoeEJNZTRBLWx3YXRXU3p2OHc1OGRNclZIREExYll4SnJCSjB0WDI3SEdMbFFHeUs2b09SZGpHZllhbi1MT1ZXWG5NXzVlWnM5cDR0LVp6MQ?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "잃어버린 체크카드, 대포통장 범죄자로 몰린 사연 - 로톡",
-          "src": "로톡",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PaEFaamktX0FLY3lLYmdzdDgwNmpJMzVrd0pOYk1qVWhCdjBMRkNsNE1xS0lfYTFvYW5Bbm9zdEVheE1XbDJGWmFERmZ2YzI4M1pLT2pWTQ?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "대포통장 조직에 유령법인 계좌 8개 넘긴 40대 징역 1년 - 연합뉴스",
-          "src": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XQ0xlT2JVWm5YeUtBX2l4MFBxUUowWV9YX0w0ekttOUYwZXpzM2RPRjJyaDdBZ3F0VmVCOXFLY2xkMU9vMHZoOF93SnBOYzE0OFZKZWJqNGZ2RG_SAWBBVV95cUxOZEVRTWdDX0dxOWRoZUk0bThnRmpGRkdjeUhwRFl6QUdxdnl5NngydjA5MzdlN1BvZV9ZSWlCMGUwTU9wdUk2OHRjdDNXc3VwTF9PUXVxeHNIM0xVaVdieHU?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "한 번의 신고로 불법추심 피해와 대포통장 등 불법추심 수단을 즉시 차단해 나가겠습니다. - 금융부문의 역할 강화를 통한 불법사금융 근절방안 발표 및 불법사금융 피해 예방을 위한 보도기준 협약식 개최 - 서울Pn",
-          "src": "서울Pn",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54REphWHJyd0JYUWx2WGlmZkFfTWFrRlI2N0lIVmNJQ0wyczhrVlFxNmFRSEw2NkYtYm9OYnhaYk1PWjRma3hIVzdNc0diSGVsSk5DWXVFQkNSVVc4dFBVWHAzTEFmZDFHSURIQW9ZSThKWmJ4Y3lCdDV3?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "금융사기꾼에 대포통장 건넨 20대 女 입건 - 제주일보",
-          "src": "제주일보",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdmFLVUlvTWEzSzFmYW5NNjIyT3NVWUF4M0Z2ZWlPeTluZ2FPdlI4NExobmpZVlVfNWpsa3FPb1JMRG9QaVl4VGE0THh3c2MzRFF6Ni1IU2VERXZZRE45U0Fsam9kSDBzR2dpTWh6eFZPUG9fMWlCQU5WSXZicjd0aW1VYUk1M0ZTcHZOZGxhWDQxdzg?oc=5",
+          "t": "정부, 국경 간 가상자산 거래 감시 강화…불법 환치기 즉시 퇴출 - 산경투데이",
+          "src": "산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzT3BlSmdFWkhnR0JOUVJrYktBR0NDMDdmV3hubGJSSlh6S1VYX1o0VklRem95Q01VZFh1S1p3aC1EZnNiN05PSE9qSEdmLWFxTS1HekhtVmtWaVJfNXo1VFpNaGZucWx6dzFhRGZLNGXSAXRBVV95cUxNLUpZd1dORXd2ek9WeWh4dDR6a3VRU1U4cTdFYnFVV3poMVRfMU9WTkU5MTJaSXViQlZ1R0VLZDJtUGsxc2s3NHFoSTlNa0hLa1lIYlJpSGdSRTBGQTRaOTgxejJZZ1NYV1BnZnFuM0RfbnZyUg?oc=5",
           "lang": "KR"
         }
       ],
@@ -324,13 +324,19 @@
         "법인카드 고액 한도로 상품권 반복 구매"
       ],
       "sql": "-- [테마룰] 상품권 깡: 상품권 업종 결제 집중·법인카드 반복\n-- 파라미터: :집중비율=0.7, :기간일=7, :최소금액=5000000\nSELECT m.mer_no, m.mer_nm, SUM(t.amt) gift_amt,\n       SUM(t.amt)/NULLIF(SUM(SUM(t.amt)) OVER (PARTITION BY t.cust_id),0) ratio\nFROM   t_txn t JOIN t_merchant m ON m.mer_no=t.mer_no\nWHERE  m.mcc IN ('5947','상품권')          -- 상품권 업종코드\n  AND  t.tx_ts >= CURRENT_DATE - :기간일\nGROUP BY m.mer_no, m.mer_nm, t.cust_id\nHAVING SUM(t.amt) >= :최소금액;",
-      "count": 86,
-      "auth": 45,
+      "count": 90,
+      "auth": 47,
       "hits": [
         {
           "t": "\"해외 스테이블코인 상품권 거래 확대⋯자금세탁 악용 우려\" - 아이뉴스24",
           "src": "아이뉴스24",
           "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TcEdGVHRNWXN4VDBLeXRQSjY2TGxyZENLOGlWVGFzMW5pVTNZQy1hNERUdmh4U2s4WXZCUlh5SFpjQ3RKQTZxRWN5Yw?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "금융연 “해외 스테이블코인으로 국내 상품권 구매, 자금세탁 우려” - 디지털애셋",
+          "src": "디지털애셋",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xUk1JZkFOd0VHVUgwYjdzb2pIZ1I2bEhYV2lXWHlrUkMzTTJ4VW43bUM3VG1qVThxZEtBengtc3NCYU4zV2p6anVGQm5yUDM1Sm5DUklkN3RoRzY3c2E0Y1J0VnUtbGo3MVhHSWoxRERfdw?oc=5",
           "lang": "KR"
         },
         {
@@ -352,9 +358,9 @@
           "lang": "KR"
         },
         {
-          "t": "사기 조직도 돈세탁은 ‘외주’…934억 세탁한 유령 상품권업체 - KBS 뉴스",
-          "src": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhd2FNYnYzUGdmRC1Fc1NVaUFwZkNQY0RNQUxVb1RWVUdJV084cExjX016U3FyRDVQU01tWFdTOXcwcndwTERxR0NQa3BoSnJ6ckhzZzRpSHlUZ1U?oc=5",
+          "t": "상품권 거래 위장 범죄수익 200억 세탁… 전직 경찰관에 징역 10년 구형 - 한국일보",
+          "src": "한국일보",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQY2hUWVFhUy1wd19SSGlWd0o0Rm0yZ2dKU3IxcldNQTY5YXdxSlZyYnlDZnlaamdxcWJxM0laajF6OG1xQUtEd2R2ZkotcFczT0Z1T3VvZ3NIMC01REVpNWF6c2NldURJMG9BUEFB0gFzQVVfeXFMT2w3SUFPZ2JPMURTOEpsOHc3NDl6MVRKUTlXbnBQbDNBeXNmYVVBczd5NFJueDFYc3o4dHZERUJ6aG9HQUFKWFlKTmNnNmZIQ0NkaFo2R1NuOGpYb2dfeGdLaXVIOGViMnNXS2JSVHhKcDJyQQ?oc=5",
           "lang": "KR"
         },
         {
@@ -364,27 +370,21 @@
           "lang": "KR"
         },
         {
+          "t": "보이스피싱 ｢상품권 인출 방식｣으로 편취한 자금세탁책 등 49명 검거(구속15명) - 탐사일보",
+          "src": "탐사일보",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBdy1yVTVweW01empCMm82dEh3VG8xWENPQ3ptY3NXemVFcDVWYkNNNFNXNFpTZ2NGaVJuWE1qQ1J3WE1IUXloU2lINm1IZzJoam04TG1WYXQyX3k2Q3V3UXRpOTZ6Wm9rWlE?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "사기 조직도 돈세탁은 ‘외주’…934억 세탁한 유령 상품권업체 - KBS 뉴스",
+          "src": "KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhd2FNYnYzUGdmRC1Fc1NVaUFwZkNQY0RNQUxVb1RWVUdJV084cExjX016U3FyRDVQU01tWFdTOXcwcndwTERxR0NQa3BoSnJ6ckhzZzRpSHlUZ1U?oc=5",
+          "lang": "KR"
+        },
+        {
           "t": "유령 상품권 업체 운영하며 930억여원 자금세탁한 일당, 검찰행 - 경기일보",
           "src": "경기일보",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xWE52Z1BNaUQzZkU4TW5UVTdfcGVfQkZWS1l5TFBwb1pScUNwNlpjSW9CLXEtSlZyd19TNFBabjVQY09pWWN4RjNQa1QzbkRyWVQ3NkN5MlpXb2M?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "보이스피싱 피해금 상품권 현금화한 '자금세탁' 일당 검거 - MBC 뉴스",
-          "src": "MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhWmNxYklhZjc3VzNuTk1WX1V4MlRUZzk1ZUlSd1o2Snl2a19mZzhHS3JMejdPZDlfc3NiNmlLUjhHd203WjZiMXlKSjRDV0EtOG9fYUVBTUJZVno5SERxZmJwSzBMT09IYVZTTlBQZFQ0RUNCdm930gF3QVVfeXFMTlUwckN2NUdhNk5GNnNnM29fWVVEekRTOGxoSjdZOXYxb0R3N013UEZWOU5HWnFqblA2bjdiNGxsNlhPWWd6Rzk4Nkk1N0pqdkw1OUJSd0VRdUkycHY3blNiWUx3cmRELVlYa2NvaVFXVlRTejZ6ZWM?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "상품권 매매업 사기 '10억 상당' 자금세탁…3명 2심 실형 - 파이낸셜뉴스",
-          "src": "파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQX2xwWGFEN01XRDA5X25iNXhsN1NVV01LQUNVQ2ZmdUIxUnNtS2dKdTQzYlUzNGNhYkw1cExEQ1FweGJ1TmJ2Tm02VEhRN3g4RjlMVDk4cC1PUQ?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "‘상품권 업체’ 간판 걸어놓고 범죄수익 934억원 세탁···일당 7명 구속 송치 - 경향신문",
-          "src": "경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IM3A1MlNzaTVaZXNqSzh2RGFZWVVOWDFjdUtYcFVLMVl6RXhCS0N6X2xVTm5vRXl5LUkzck03ZnFiZlY0V0kyYmZYc21JMmN1c2NjdHFBTS1RUQ?oc=5",
           "lang": "KR"
         }
       ],
@@ -401,49 +401,37 @@
         "N단계 자금흐름 추적 시 단순 통과 계좌 다수"
       ],
       "sql": "-- [테마룰] 다단계 레이어링: 입금 후 단시간 연쇄 이체 (3단계+)\n-- 파라미터: :간격분=30, :최소단계=3\nWITH RECURSIVE chain AS (\n  SELECT tx_id, from_acct, to_acct, amt, tx_ts, 1 depth\n  FROM   t_txn WHERE tx_ts >= CURRENT_DATE - 1\n  UNION ALL\n  SELECT n.tx_id, c.from_acct, n.to_acct, n.amt, n.tx_ts, c.depth+1\n  FROM   chain c JOIN t_txn n ON n.from_acct=c.to_acct\n  WHERE  n.tx_ts BETWEEN c.tx_ts AND c.tx_ts + INTERVAL ':간격분' MINUTE\n    AND  c.depth < 6)\nSELECT * FROM chain WHERE depth >= :최소단계;",
-      "count": 13,
-      "auth": 11,
+      "count": 11,
+      "auth": 8,
       "hits": [
         {
-          "t": "공소청 '보완수사'로 보이스피싱 자금세탁 조직원 5명 덜미 - 연합뉴스",
-          "src": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uYUNqcHV5eUNDdjdiam5zR2RraFl1MGh1czl4dEc3Q21PMExEOVlYUUNadVFXQ3VTeTltbE1SRXRGYkhWUno3SkNncmtraWRaa2VhbjM1NkhWZVXSAWBBVV95cUxQNV96aHJHc2ZFQ3l4LTJsRWI4eDNobllPUjZYUm5MSDJFbGllbkNQTmVIMzNkSzNNTHVkOGtaQVNPRjNRU0lTb1AwUERVa0tyMnFKV1pnMTJ0cEx2S3hLT1g?oc=5",
+          "t": "공소청 '보완수사'로 보이스피싱 자금세탁 조직원 5명 덜미 - 연합뉴스 한민족센터",
+          "src": "연합뉴스 한민족센터",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96NXdYOW05QW9nOE9jRzlSTnFUUUF2UjJWc2EwRnNVTzdMb0I0T1RUaWRfQWxTcU5GWW4zSGtNYUhEWVZTWmZ6c2pVMnNqUHJneEk3cGRUdlB3UW5QT0Z5a200WXE5RDZvVzFtV3Q4NGEwbVBE?oc=5",
           "lang": "KR"
         },
         {
-          "t": "中 밀항 보이스피싱 자금세탁 조직 총책 구속기소…100억 대 세탁 의심 - 뉴스1",
-          "src": "뉴스1",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13UWNmS01JRndiZnFOX2c1ZjQwZnJDcnViZGRzUkVtUHZNazFuUG54QUsyVGJQclRSR1NkbG80WlVoUHpKenoySW52UXhoeXhFc1g3dkZseUVveE1pbk5ucEloYkM?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "코인 알바로 위장하고 텔레그램도 조작…100억대 자금세탁 조직 적발 - 머니투데이",
+          "t": "\"코인 알바인 줄 알았어요\"…들통난 100억대 보이스피싱 자금세탁 조직 - 머니투데이",
           "src": "머니투데이",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fX1VhdUdGZkFfVlhvd1dMWktzN3A0NURkcWlBS2lHZmFmSmhQVjVaWU5ReW5zV2xTU3FwZ0NsdzFERVZDZWJiNVhaOWZYOUQzRHZtMFNzQXJRMzV5SnExbF9mUHVBdzBVSXZ30gFwQVVfeXFMT2Z2c3FtSmR5SjVwX0RnLTdlcEw5bThRNWE0Z3o3dlpqTy1aTnIwdU1xSUZaQmMxWFpMOFh0eGZsTWQ2N0hzUVlyVTNydG1icThlcVB5T0d0QnBGc29ZWmpYLU1QX2s0OFVZUHBZdWNueQ?oc=5",
           "lang": "KR"
         },
         {
-          "t": "\"문까지 부쉈다\" 5000억 자금세탁 조직 검거 - 대한민국 정책브리핑",
-          "src": "대한민국 정책브리핑",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QM2dVQ0p0akpSZzhzOUlFYXFRTTVhWGtadkxTSGR5V1BZRk16UWxyVmJ0Njk1UGdVazJ0c0pNYjZjd2VrR0NEaExmR2pFanRrOXVvMjhWdnZpbGNjd0NWZ2h0Mkltb25naGhUdQ?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "울산경찰, 대포통장 공급·돈 세탁 조직 무더기 검거 - 울산제일일보",
-          "src": "울산제일일보",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWa3pYVGhyZU9ORENnMGJfZ1VtWmlwRmNvZDZfMU9ONXNWV3I2YTJOMzVQMm5CSVFRYnMzQWx0WTJGVXQxZ2ZtZ2JEeGNhOXNoQVEyT1ZBcTVXMTVqS2Z5QlNLZ3RXdw?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "피싱 수익으로 상품권 사서 코인으로 전환… 경찰, 자금세탁 조직 일망타진 - 한국일보",
-          "src": "한국일보",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tenFBdGtuUkVTNURkVEIwSFNCdGNWQWwyN1pjaWs5ZWtTcWhPYlFFQWs1TjZ1SDd1S29SeUNzTENiYUpuUFJaaWJqM2paOE1KQnp4d2VYOVFwejdnR2VKSHl0WGx5NlQ2U0VOeUpB0gFzQVVfeXFMTzJ2bDBqTTZfUnVOM1dnbVNkdVRSeFFPejJBTVM3eTZHSUNZYnlDWFJCNnAzZ0F6S1lrT0xKT1VMbWhGOGprUGNkUkhvNXV4MEdMRnJiY1BHaEpRV3l4b1RIdVdJemxlM29ObW53U3VLT1FhVQ?oc=5",
+          "t": "경찰, 5천900억원대 불법 도박자금 세탁 조직원 23명 송치 - 연합뉴스",
+          "src": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHVXRfVUxVcElKQUk5WVZZd25jZDhSWndBeHl0b0FfVEp0U3ZaQkhkZjNVLUl3SUtHWFRvRndIdjlhTmQzTWFPeXkyb1g4NmVJRFpuVWx3eEMyd1nSAWBBVV95cUxQNktHX0ZqZ29zMC1CYTNIRDBZbFliY29hOGloMXYtN1loVVg2TDlyVGtOekJLZTBfQUZMR29ibEVyRXhGbDlhOTVWMnYwV1h2UG5aNXZ6YWtOMlN0dTVjdVE?oc=5",
           "lang": "KR"
         },
         {
           "t": "상품권업체로 꾸며 934억원 세탁…자금세탁 조직 7명 구속 송치 - https://www.seoulilbo.co.kr/",
           "src": "https://www.seoulilbo.co.kr/",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5raUx5TmF2Z3F0RXNJaVp5ckptNUFvV0xVZC1tbmxLT1JmSkJtQ3NEQlNnQTk2MHV5b0ZwVVFQa1BOQ2xoaHVFMFRwSzF5SmU4WnF2RTZ6RGphR3Z2OVJpRVF2SHRLZjdseFYwbnVn?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "피싱 수익으로 상품권 사서 코인으로 전환… 경찰, 자금세탁 조직 일망타진 - 한국일보",
+          "src": "한국일보",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tenFBdGtuUkVTNURkVEIwSFNCdGNWQWwyN1pjaWs5ZWtTcWhPYlFFQWs1TjZ1SDd1S29SeUNzTENiYUpuUFJaaWJqM2paOE1KQnp4d2VYOVFwejdnR2VKSHl0WGx5NlQ2U0VOeUpB0gFzQVVfeXFMTzJ2bDBqTTZfUnVOM1dnbVNkdVRSeFFPejJBTVM3eTZHSUNZYnlDWFJCNnAzZ0F6S1lrT0xKT1VMbWhGOGprUGNkUkhvNXV4MEdMRnJiY1BHaEpRV3l4b1RIdVdJemxlM29ObW53U3VLT1FhVQ?oc=5",
           "lang": "KR"
         },
         {
@@ -456,6 +444,18 @@
           "t": "경찰, 자금세탁 조직 검거…\"해외 피싱조직 수익금 테더로 세탁\" - 한국경제",
           "src": "한국경제",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HTTJ4S1NjeE5Hei1HUFJLNkE2ajF4UGQwYlE3Nm8tTGFlQlFCY19zLUNhbHZCc3N2dkkzUVJERzlRMHBBelI5RlJwS3Nnd043dEJ5c2t1dkdfUQ?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "경찰, 자금세탁 조직 11명 검거…상품권 현금화 후 테더로 송금 - 폴리스TV",
+          "src": "폴리스TV",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlN2h1UFpWenp4cTNRbEp4TDhPd0ZBYmhYQTZBWWdIVDNpLW5PVzVCcDhZLU8zWXpHV0dqc0xHc290bDhRZ0ZUdHdXZTA2cDR0VUhlbjBPZWpQVUYxSjhhWWdXZmVDZ3JNUm5lRw?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "상품권 사업자 위장해 35억 세탁…국내 자금세탁 조직 '덜미' - 뉴시스",
+          "src": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTRUtJVlROSDM3cjJ3YXRRVU0wNXdhb3BWSjlLNjhwaWpoSzVZTHpBS00xUS1KVmpFWkFzRVlDUmtlbEdNTDhITjZKOW05YzlxUjJtUDhHX0VIQW95RlJ6YdIBeEFVX3lxTE5yaVNSXzE5TnpwbjRZQVdoOTBlMVZtQXBZTV9oQW1yVVpsVlZicVF3WkI5a3c1b0hXb2lETFNoejUybDJhWW5TUXJnODBPWU00ZmJES0JJYnR4VGZON1VUMEZ4aDN0cFZIZzlhVzVNOUtYbW12ajVQZw?oc=5",
           "lang": "KR"
         },
         {
@@ -478,15 +478,9 @@
         "대표·주주가 다수 법인에 중복 등장"
       ],
       "sql": "-- [테마룰] 페이퍼컴퍼니: 설립 직후 고액 거래\n-- 파라미터: :설립일수=90, :고액=50000000\nSELECT c.corp_no, c.corp_nm, c.est_dt, SUM(t.amt) tot\nFROM   t_txn t JOIN t_corp c ON c.cust_id=t.cust_id\nWHERE  c.est_dt >= CURRENT_DATE - :설립일수\nGROUP BY c.corp_no, c.corp_nm, c.est_dt\nHAVING SUM(t.amt) >= :고액;",
-      "count": 16,
-      "auth": 3,
+      "count": 11,
+      "auth": 1,
       "hits": [
-        {
-          "t": "대포통장 조직에 유령법인 계좌 8개 넘긴 40대 징역 1년 - 연합뉴스",
-          "src": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XQ0xlT2JVWm5YeUtBX2l4MFBxUUowWV9YX0w0ekttOUYwZXpzM2RPRjJyaDdBZ3F0VmVCOXFLY2xkMU9vMHZoOF93SnBOYzE0OFZKZWJqNGZ2RG_SAWBBVV95cUxOZEVRTWdDX0dxOWRoZUk0bThnRmpGRkdjeUhwRFl6QUdxdnl5NngydjA5MzdlN1BvZV9ZSWlCMGUwTU9wdUk2OHRjdDNXc3VwTF9PUXVxeHNIM0xVaVdieHU?oc=5",
-          "lang": "KR"
-        },
         {
           "t": "대포통장 조직에 유령법인 계좌 8개 넘긴 40대 실형 - 경북매일",
           "src": "경북매일",
@@ -494,33 +488,15 @@
           "lang": "KR"
         },
         {
-          "t": "유령법인 계좌 8개 만들어 대포통장 조직에 넘긴 40대 징역 1년 - 세계일보",
-          "src": "세계일보",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zQTlYUy1TblVHenRDSGxxWVltY1FVMU5NU2JVQV9RdUxyekhMb3RCVDAtLUdQbDNYUHN5Q0g4SDlKdVlud1lvYkRhdnhjZTVtaExqeFFIS23SAVRBVV95cUxNRTFiVFhfeHlYNC1uZWQzaVQyVXFib1N4NDg4aXdRSDAtZE93Yl9NV1QzYzZDZjRRMHFRN0xxeVBOWmNyVmJ5Tk0zWGJaU0h6cXVCNV8?oc=5",
+          "t": "대포통장 조직에 유령법인 계좌 8개 넘긴 40대 징역 1년 - 연합뉴스",
+          "src": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XQ0xlT2JVWm5YeUtBX2l4MFBxUUowWV9YX0w0ekttOUYwZXpzM2RPRjJyaDdBZ3F0VmVCOXFLY2xkMU9vMHZoOF93SnBOYzE0OFZKZWJqNGZ2RG_SAWBBVV95cUxOZEVRTWdDX0dxOWRoZUk0bThnRmpGRkdjeUhwRFl6QUdxdnl5NngydjA5MzdlN1BvZV9ZSWlCMGUwTU9wdUk2OHRjdDNXc3VwTF9PUXVxeHNIM0xVaVdieHU?oc=5",
           "lang": "KR"
         },
         {
-          "t": "대포통장 조직에 유령법인 계좌 8개 넘긴 40대 징역 1년 - 파이낸셜뉴스",
-          "src": "파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83X1FTcnI1emZiOTFXeHhwRTZmN1ZhcGxMSE55MVZQWWh4b29QRmtOZGVhRkpmYVViLTBSTEJhVVZyR0VQc2tVUFlpM1NJdzJvWmNzSkRWSDYxZw?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "유령법인 명의 통장 범죄조직에 유통...조폭 등 68명 검거 - YTN",
-          "src": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPWXdmLURLN1d5UUF0bUFIZGdEZlFWMTRxTGtTcDFoUFBpam1nTTZaRnZJZDRCNGxmczBrcmJOVV9XbUV3aHA2T3BpdGN3Yy1NTnFoQlZkMW5sMWp6Rmc?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "'대포통장이 1,000개?' 유령 법인 만들어 대포계좌 유통한 조직 무더기 검거 - 대구MBC",
-          "src": "대구MBC",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EYVI1eUhhMC1wb1gwX3JrRjgwUXF5eXotUmtqdjBtdE5CRFJka0hrVTFGVkY1bXFJTUN3Um5QTDIydm1MVUFxcldDanU?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "유령법인 명의 대포계좌 유통조직 64명 검거...26명 구속 - Tbc.co.kr",
-          "src": "Tbc.co.kr",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa2MwRWZPTkV2bEU0Z29pb2F0akJnT2RHWUVhS3I5S1JETERfOGJMdzVadmcwck9zNHJPTTl0cjhzWEJMNXlmUVpOT3FJMFgySXZXSjlMM2dUbkJaUzhPMGJURFU1LXFBLUV5YkdPUlZFUnJFaFFGVE40MHgzNVJtNg?oc=5",
+          "t": "노숙인 앞세워 유령법인 설립…대포통장 조직 무더기 검거 - 인천일보",
+          "src": "인천일보",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBdFhHeHIyMi1nSlpFeTZ1TmRiR24wbUtlT1pfTWdFQnhGWnNTb3FSaTNRRjk4d1h0ZzNwQjdpYkJaYnlUYXluVVFpOU8tdU9aQ2JmSVpNUzBMeEZJRmpWemxXTVNRc3JFbWxzZVoyZWk?oc=5",
           "lang": "KR"
         },
         {
@@ -540,74 +516,33 @@
           "src": "Moody's",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOVhNSjR6bmVuMEIxYjZqclNINXNyWms1OERheGh3aDcyaDQ2bFFJcjlvX0pJNkRwbU5qRGRHamduSzlEdWRqNTRPU0xDS0lHUkFNbTFRZ19oQVRJbHZTNnZSZGtqV2dDa1BYMTZESklhdThqbkw2VXVYNVRLYVMwaHljX3p0SGlzcGFycEs0NWpJMUpSRWZnNjluUEp6OHM?oc=5",
           "lang": "EN"
+        },
+        {
+          "t": "In Depth: Inside the U.K.’s China-Linked Shell Company Factory - Caixin Global",
+          "src": "Caixin Global",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM28xVVZsdk44Y2w1bExuLWFjQ3NzZ0xrQy1oWVdhNDE4c2s4bXV6NG1wTEZRMGNRX3doU0huck82ckZtWFpXbDZ4S1BqOFRLeVdIMnZCQkZEVEx3RDBoODV3SENOcDN5RXNHQlFfOUVHTm1nbUxoV2NWaldOUjA3ZmpKS01GekRlbDhBaXJHd0lybWtGTjVLY0tRSkVDcFJGQzFMX1YxWWFKNE1kaTdEUE5xTQ?oc=5",
+          "lang": "EN"
+        },
+        {
+          "t": "'Notorious' shell company frontman arrested on the Gold Coast - ABC News & Headlines – Australian Broadcasting Corporation",
+          "src": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSS1kWng1Q0xteVNoWDNOQ0gxRGIwY0VNU0NCM0VneVU4Q2NCYzlRWmdCaVF4bnBXbkhUQ1EwM2ZSaWpuMHVFczlyaEpsY2o0UHF5bzlqcnhyTWdHQzlscWVnTjdIVUpwdml6dXJ0WnQzaEhpRDhGdGZtNDBEa3Y0M0ZvS2czT1o3RUp0ZThsbXVBZTVOVXc3ZGEzUV9uQ3JORTJUb0RqVHdBUVk3amV1dQ?oc=5",
+          "lang": "EN"
+        },
+        {
+          "t": "Treasury ends enforcement of business ownership database meant to stop shell company formation - NBC News",
+          "src": "NBC News",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaTdkdmNEbTBXb3J6dE9IdTVlR0FBSVpSUlJibFRPRnJDMjZFMWE0QkhZZ2pDanVNMkhMd2lxcUhrOWVqS1lWdE9XZzZrdmlYMFd1V0hLdW5hZXQzRTRCTXdqWWY3RnMwVW9wT2JfVWdGb0M5Q3ZIeVZtdE1ndEJueWNnN2ZodDVmdXIyYjBCT2Y3WkpXTndRdFdIc2l5ZF9KZmpGTlVDLTdjVkM3M1VDMHFDNGdCUHVvRnZuakZJdVduV0pVTnlr?oc=5",
+          "lang": "EN"
+        },
+        {
+          "t": "Red Flags Like 942-Year-Old Directors Show If Shell Company Is a Fraud - Business Insider",
+          "src": "Business Insider",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaEZUcENQaXJVX2Y0M2ppVGxCVWdBWTBUM1lFdUk0NHAzOXhDNW9KMy1FWUhHUDZsQzdnOUllNnVmOWZQR3A1SGxqaVBaODVpSUx0WVZtRWVXT08xckcxZWdQVkxuU0VTZU9NR2MzbGVIbjh6NHl6Y2pmSGJ4MHFISGVfaHNvN2o4SnlPS0ZzTF9MUThzaXJSR1ZLTkhYX3Z0aWZQRXJMYzdZVTJiZ2FxZXhR?oc=5",
+          "lang": "EN"
         }
       ],
-      "score": 43
-    },
-    {
-      "id": "invest",
-      "name": "리딩방·투자사기",
-      "sev": 2,
-      "why": "투자 가장으로 자금 모집 후 세탁. 가상자산과 결합 빈발.",
-      "str": [
-        "불특정 다수→단일 계좌 집금",
-        "수익 배분 가장한 분산 이체",
-        "집금 직후 코인 환전·해외 이전"
-      ],
-      "sql": "-- [테마룰] 리딩방·투자사기: 불특정 다수 → 단일 집금 → 단기 출금\n-- 파라미터: :입금인수=10, :출금비율=0.8, :기간일=14\nSELECT x.to_acct, x.senders, x.in_amt, o.out_amt\nFROM  (SELECT to_acct, COUNT(DISTINCT from_acct) senders, SUM(amt) in_amt\n       FROM t_txn WHERE tx_ts>=CURRENT_DATE-:기간일 GROUP BY to_acct\n       HAVING COUNT(DISTINCT from_acct)>=:입금인수) x\nJOIN  (SELECT from_acct, SUM(amt) out_amt FROM t_txn\n       WHERE tx_ts>=CURRENT_DATE-:기간일 GROUP BY from_acct) o\n  ON  o.from_acct=x.to_acct\nWHERE o.out_amt >= x.in_amt * :출금비율;",
-      "count": 8,
-      "auth": 5,
-      "hits": [
-        {
-          "t": "'주식 리딩 사기' 20억대 자금 세탁...30대 외국인 실형 - 기호일보",
-          "src": "기호일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwOWh2cFMzZXNDQkxmNklyZk5oTXpJeW1jMkpTVmJKcWo1elhHVmlXU01PcWtXRVdXTkU5cklMMHI4N3JGN2lDbGNkVWR3c3oxVFJUTVBPTFdnS3BLTUdnRzFXR1JQZkRWeGpvTkVYMA?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "’BTS 인기’ 미끼로 eSIM 투자 사기…대포통장 제공 2명 구속 - 연합뉴스TV",
-          "src": "연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53Mm83YU5rWEJ3cnZtNDlDd3ZjRW5lY3NnVkRha3RNM2tTTTBWdFBtS3RINzB6WG5FUWlVTXUwWUh0M2p1al9Lak9OQm41VGtzNVE3cEhqeC16QzBIU1YtMHdONDB3Z28?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "[단독]‘대포통장 동결’ 확대에, 투자 사기도 458억 되찾았다 - 동아일보",
-          "src": "동아일보",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nZl9UeDc0MzBha3VmNml4R2NsX0JkcTFuQkl2OVJteHNuMWhjMklOV1h2UF9PZWplWkVHd3p0dlRPLU9SWWZ1ZVJIa3BSN0FnbkhyQkp6dWUyck5uZm5mWHo1ZERKODByODBwN2xHdnBkRkJVNHfSAWZBVV95cUxNbl81RHd2LXZiZXYzd1plMDFhelNOeThKX0hmQlFkYUs4bTl3c2kwUERvZEVTRzdhaENOblFzSnBqeTdIeWMyU1RHaFNRUFUxcmRQTUNtZDdjVWZ5TjlDcU1pWlhoNXc?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "상품권 업체 간판 걸고 934억 세탁…투자사기 뒷돈 대준 '외주 세탁조직' 구속 - 뉴스법률",
-          "src": "뉴스법률",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwenZOTk05NlhNT1lnSEtnVkF4N0hIbC1vNnVnSDJob05YYmdQOG50U0ZSMWtSMk1OaVpGcm1xbzFjWk5mdWNMQzIyWlFlSU5uU285RVZ2Zng?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "재테크 리딩 투자 사기 피해자들 돈 세탁 30대, 징역 3년 선고 - 연합뉴스",
-          "src": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PLVVDblVCMEZ1ZTVRMDU2Z1gxZ20xZHAxeTJhTHFuQmthZVVrMjNKWHBTb3RrTDlzMFEzMTJpQjRqYkJ5M0V1eFdEZVh6Sk82YTJlOF9adFFOcFHSAWBBVV95cUxNczlyWFJZRXZ5Z3RZRkhOQ1BmTldNRkxXU01DTmFUS0wtM21DOWEySThUczB5TXk0WDlqS3NqLUExWUpHenAydE5EZ0xJOEt5aXJ3UU1Fbjd5MUxRYmxrc3U?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "‘주식리딩방’ 사기 피해금 90억원 ‘상품권 깡’ 자금 세탁 일당 검거 - 경향신문",
-          "src": "경향신문",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hQ0NQQkE3bzU5SVBKZXAtcWxGVXJQc3FzVFJrMjkxdmoyX095cEgzRkxhb09Lc3R0a2s1Y2p0MmhIZkQ0MFJJckViU3ZsQWQ5LTA3NGEzZTd0Z9IBX0FVX3lxTE5qa09MNXNPdng3eVp0bkJFOGRBZURVSmpPMVFVSFBzbnpVMUVBYU5lalZ3b19KeVRJVnJZNjNmTFRzSzNfWWc5cENTS21GUG12M2lnZTJXV1I5TTY1U0g4?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "로맨스·투자사기 수익 100억 상품권 돈세탁, 총책 징역 5년 전망 - 로톡뉴스",
-          "src": "로톡뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RaEpHa2l2cjNRazRCdEdYaUE5bDlQRjY3djAwY1J2MXlMQzdwVWNPczllTjdlTE1oQTcyR3RZaHVlY283dGF1eUxyWndEXy0tcHJDTmdDelRfdw?oc=5",
-          "lang": "KR"
-        },
-        {
-          "t": "투자 사기 피해 금액 상품권 거래로 가장…100억원대 자금세탁 조직 적발 - 서울En",
-          "src": "서울En",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZRXNpSjlBTjEwOUMtNkd2Zk5PVVFvVkJzRUtFeWRfSU5UTEJiT1ZKdzY1Nmlmd29DalhRVnRoeERKc1NJNFJzLVIzZ0hGR0FXX2FuWTRPXy1odmZKUGdCSjdiMjZhMnVHbWZfX1AzdTlQZE4xYVhVU19HVQ?oc=5",
-          "lang": "KR"
-        }
-      ],
-      "score": 37
+      "score": 36
     },
     {
       "id": "limit",
@@ -624,6 +559,59 @@
       "auth": 0,
       "hits": [],
       "score": 30
+    },
+    {
+      "id": "invest",
+      "name": "리딩방·투자사기",
+      "sev": 2,
+      "why": "투자 가장으로 자금 모집 후 세탁. 가상자산과 결합 빈발.",
+      "str": [
+        "불특정 다수→단일 계좌 집금",
+        "수익 배분 가장한 분산 이체",
+        "집금 직후 코인 환전·해외 이전"
+      ],
+      "sql": "-- [테마룰] 리딩방·투자사기: 불특정 다수 → 단일 집금 → 단기 출금\n-- 파라미터: :입금인수=10, :출금비율=0.8, :기간일=14\nSELECT x.to_acct, x.senders, x.in_amt, o.out_amt\nFROM  (SELECT to_acct, COUNT(DISTINCT from_acct) senders, SUM(amt) in_amt\n       FROM t_txn WHERE tx_ts>=CURRENT_DATE-:기간일 GROUP BY to_acct\n       HAVING COUNT(DISTINCT from_acct)>=:입금인수) x\nJOIN  (SELECT from_acct, SUM(amt) out_amt FROM t_txn\n       WHERE tx_ts>=CURRENT_DATE-:기간일 GROUP BY from_acct) o\n  ON  o.from_acct=x.to_acct\nWHERE o.out_amt >= x.in_amt * :출금비율;",
+      "count": 6,
+      "auth": 2,
+      "hits": [
+        {
+          "t": "'주식 리딩 사기' 20억대 자금 세탁...30대 외국인 실형 - 기호일보",
+          "src": "기호일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwOWh2cFMzZXNDQkxmNklyZk5oTXpJeW1jMkpTVmJKcWo1elhHVmlXU01PcWtXRVdXTkU5cklMMHI4N3JGN2lDbGNkVWR3c3oxVFJUTVBPTFdnS3BLTUdnRzFXR1JQZkRWeGpvTkVYMA?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "양부남 의원, \"KOK 코인 사기, 범죄수익 보전 17% 그쳐\" - 글로벌뉴스통신GNA",
+          "src": "글로벌뉴스통신GNA",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CMVQwLTNKU1ZUdTlfMFFSSWZFajZNRTF1QUJhSGNTTWs4WDM5VFR6QWItRXNSVXliNXFjVnY1TGZfZTlsRU1NMm5UdXJZX3ZYeUw0Nkw4c2lya29WcnNfQjdXX0tBbTdCQzFqODBMZktINFZo?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "[단독]‘대포통장 동결’ 확대에, 투자 사기도 458억 되찾았다 - 동아일보",
+          "src": "동아일보",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nZl9UeDc0MzBha3VmNml4R2NsX0JkcTFuQkl2OVJteHNuMWhjMklOV1h2UF9PZWplWkVHd3p0dlRPLU9SWWZ1ZVJIa3BSN0FnbkhyQkp6dWUyck5uZm5mWHo1ZERKODByODBwN2xHdnBkRkJVNHfSAWZBVV95cUxNbl81RHd2LXZiZXYzd1plMDFhelNOeThKX0hmQlFkYUs4bTl3c2kwUERvZEVTRzdhaENOblFzSnBqeTdIeWMyU1RHaFNRUFUxcmRQTUNtZDdjVWZ5TjlDcU1pWlhoNXc?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "상품권 업체 간판 걸고 934억 세탁…투자사기 뒷돈 대준 '외주 세탁조직' 구속 - 뉴스법률",
+          "src": "뉴스법률",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwenZOTk05NlhNT1lnSEtnVkF4N0hIbC1vNnVnSDJob05YYmdQOG50U0ZSMWtSMk1OaVpGcm1xbzFjWk5mdWNMQzIyWlFlSU5uU285RVZ2Zng?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "‘주식리딩방’ 사기 피해금 90억원 ‘상품권 깡’ 자금 세탁 일당 검거 - 경향신문",
+          "src": "경향신문",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hQ0NQQkE3bzU5SVBKZXAtcWxGVXJQc3FzVFJrMjkxdmoyX095cEgzRkxhb09Lc3R0a2s1Y2p0MmhIZkQ0MFJJckViU3ZsQWQ5LTA3NGEzZTd0Z9IBX0FVX3lxTE5qa09MNXNPdng3eVp0bkJFOGRBZURVSmpPMVFVSFBzbnpVMUVBYU5lalZ3b19KeVRJVnJZNjNmTFRzSzNfWWc5cENTS21GUG12M2lnZTJXV1I5TTY1U0g4?oc=5",
+          "lang": "KR"
+        },
+        {
+          "t": "로맨스·투자사기 수익 100억 상품권 돈세탁, 총책 징역 5년 전망 - 로톡뉴스",
+          "src": "로톡뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RaEpHa2l2cjNRazRCdEdYaUE5bDlQRjY3djAwY1J2MXlMQzdwVWNPczllTjdlTE1oQTcyR3RZaHVlY283dGF1eUxyWndEXy0tcHJDTmdDelRfdw?oc=5",
+          "lang": "KR"
+        }
+      ],
+      "score": 28
     },
     {
       "id": "gold",
